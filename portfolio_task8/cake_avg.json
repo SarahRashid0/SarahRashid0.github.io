@@ -1,32 +1,49 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "config": {
-    "background": "#FDFBF7",
-    "font": "Baskerville, serif",
-    "view": {"stroke": "transparent"},
-    "range": {"category": {"scheme": "brownbluegreen"}},
-    "point": {"filled": true, "opacity": 0.95},
+    "background": "#F5F1E8",
+    "font": "Libre Baskerville, Baskerville, serif",
+    "view": {
+      "stroke": "transparent"
+    },
+    "range": {
+      "category": {
+        "scheme": "brownbluegreen"
+      }
+    },
+    "point": {
+      "filled": true,
+      "opacity": 0.95
+    },
     "axis": {
       "labelColor": "#676A86",
       "labelFontSize": 11,
-      "labelFont": "Baskerville",
+      "labelFont": "Libre Baskerville, Baskerville, serif",
       "labelOpacity": 0.7,
       "tickColor": "#676A86",
       "tickOpacity": 0.5,
       "domainColor": "#676A86",
       "domainOpacity": 0.5,
       "gridColor": "#676A86",
-      "gridDash": [2, 2],
+      "gridDash": [
+        2,
+        2
+      ],
       "gridOpacity": 0.5,
       "title": null,
       "titleColor": "#676A86",
       "titleOpacity": 0.8,
       "tickSize": 4
     },
-    "axisXTemporal": {"grid": false},
+    "axisXTemporal": {
+      "grid": false
+    },
     "axisYQuantitative": {
       "gridColor": "#676A86",
-      "gridDash": [1, 5],
+      "gridDash": [
+        1,
+        5
+      ],
       "gridOpacity": 0.5,
       "ticks": false,
       "labelPadding": 5,
@@ -38,7 +55,7 @@
       "titleY": -5
     },
     "legend": {
-      "titleFont": "Baskerville",
+      "titleFont": "Libre Baskerville, Baskerville, serif",
       "titleFontSize": 14,
       "titleColor": "#1a1a1a",
       "title": null,
@@ -46,7 +63,7 @@
       "labelFontSize": 12
     },
     "title": {
-      "font": "Baskerville",
+      "font": "Libre Baskerville, Baskerville, serif",
       "fontSize": 16,
       "color": "#1a1a1a",
       "subtitleFontSize": 14,
@@ -54,9 +71,9 @@
     }
   },
   "title": {
-    "text": "The Price of Making A Cake",
-    "font": "Baskerville",
-    "subtitleFont": "Baskerville",
+    "text": "The Price of Making a Cake",
+    "font": "Libre Baskerville, Baskerville, serif",
+    "subtitleFont": "Libre Baskerville, Baskerville, serif",
     "subtitle": [
       "Average price of cake components",
       "Source: ONS microdata via Davies (2021)",
@@ -73,8 +90,18 @@
   "params": [
     {
       "name": "hover",
-      "select": {"type": "point", "fields": ["item_name"], "on": "pointerover"},
-      "value": [{"item_name": "None"}]
+      "select": {
+        "type": "point",
+        "fields": [
+          "item_name"
+        ],
+        "on": "pointerover"
+      },
+      "value": [
+        {
+          "item_name": "None"
+        }
+      ]
     }
   ],
   "encoding": {
@@ -82,11 +109,25 @@
       "type": "temporal",
       "timeUnit": "yearmonth",
       "field": "quote_date",
-      "axis": {"format": "%Y"}
+      "axis": {
+        "format": "%Y"
+      }
     },
-    "y": {"aggregate": "sum", "field": "price", "title": "Average price (GBP)"},
-    "color": {"field": "item_name"},
-    "opacity": {"condition": {"param": "hover", "value": 1}, "value": 0.7},
+    "y": {
+      "aggregate": "sum",
+      "field": "price",
+      "title": "Average price (GBP)"
+    },
+    "color": {
+      "field": "item_name"
+    },
+    "opacity": {
+      "condition": {
+        "param": "hover",
+        "value": 1
+      },
+      "value": 0.7
+    },
     "tooltip": [
       {
         "type": "temporal",
@@ -94,7 +135,11 @@
         "timeUnit": "yearmonth",
         "title": "Month"
       },
-      {"type": "nominal", "field": "item_name", "title": "Item"},
+      {
+        "type": "nominal",
+        "field": "item_name",
+        "title": "Item"
+      },
       {
         "type": "quantitative",
         "field": "price",

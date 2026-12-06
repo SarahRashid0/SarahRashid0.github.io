@@ -1,16 +1,13 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
   "description": "Grouped bar chart comparing rural and urban access to safely managed drinking water (from 2012–2024).",
-
   "data": {
     "url": "https://raw.githubusercontent.com/SarahRashid0/SarahRashid0.github.io/refs/heads/main/portfolio_task3/washdata_urban_rural.csv"
   },
-
   "mark": {
     "type": "bar",
     "size": 20
   },
-
   "encoding": {
     "x": {
       "field": "Year",
@@ -18,8 +15,8 @@
       "axis": {
         "labelAngle": 0,
         "title": "Year",
-        "labelFont": "Baskerville",
-        "titleFont": "Baskerville"
+        "labelFont": "Libre Baskerville, Baskerville, serif",
+        "titleFont": "Libre Baskerville, Baskerville, serif"
       }
     },
     "y": {
@@ -27,40 +24,51 @@
       "type": "quantitative",
       "title": "Safely Managed Water (%)",
       "axis": {
-        "labelFont": "Baskerville",
-        "titleFont": "Baskerville"
+        "labelFont": "Libre Baskerville, Baskerville, serif",
+        "titleFont": "Libre Baskerville, Baskerville, serif"
       }
     },
     "color": {
       "field": "Residence Type",
       "type": "nominal",
       "title": "Residence Type",
-      "scale": {"scheme": "greenblue"},
+      "scale": {
+        "scheme": "greenblue"
+      },
       "legend": {
-        "labelFont": "Baskerville",
-        "titleFont": "Baskerville"
+        "labelFont": "Libre Baskerville, Baskerville, serif",
+        "titleFont": "Libre Baskerville, Baskerville, serif"
       }
     },
     "xOffset": {
       "field": "Residence Type"
     },
     "tooltip": [
-      {"field": "Year"},
-      {"field": "Residence Type"},
-      {"field": "Coverage", "format": ".1f"}
+      {
+        "field": "Year"
+      },
+      {
+        "field": "Residence Type"
+      },
+      {
+        "field": "Coverage",
+        "format": ".1f"
+      }
     ]
   },
-
   "title": {
     "text": "Urban vs Rural Access to Safely Managed Drinking Water (2012–2024)",
-    "font": "Baskerville"
+    "font": "Libre Baskerville, Baskerville, serif"
   },
-
   "config": {
-    "background": "#FDFBF7",
+    "background": "#F5F1E8",
     "style": {
-      "guide-label": {"font": "Baskerville"},
-      "guide-title": {"font": "Baskerville"}
+      "guide-label": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      },
+      "guide-title": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      }
     }
   }
 }

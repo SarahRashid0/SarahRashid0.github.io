@@ -3,421 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me | Sarah Rashid</title>
+    <title>About | Sarah Rashid</title>
+    <link rel="icon" href="icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    
-    <link rel="icon" type="image/svg+xml" href="icon.png">
-    <link rel="alternate icon" href="icon.png">
-
-
-    <style>
-        body {
-            background-color: #f5f1e8;
-            margin: 0;
-            padding: 0;
-            min-height: 100vh;
-        }
-
-        /* Override the default section background */
-        .section {
-            background-color: white;
-        }
-
-        .timeline-container {
-            max-width: 1400px;
-            margin: 0 auto 80px;
-            position: relative;
-            min-height: 800px;
-        }
-
-        .timeline-svg {
-            position: absolute;
-            top: 0;
-            left: 0;
-            z-index: 1;
-            width: 100%;
-            height: 900px;
-        }
-
-        .arrow-path {
-            stroke: #2d5016;
-            stroke-width: 3;
-            fill: none;
-            opacity: 0;
-            transition: opacity 0.8s ease-in-out;
-        }
-
-        .arrow-path.visible {
-            opacity: 1;
-        }
-
-        .photo-container {
-            position: absolute;
-            text-align: center;
-            opacity: 0;
-            transition: opacity 0.8s ease-in-out;
-            z-index: 2;
-        }
-
-        .photo-container.visible {
-            opacity: 1;
-        }
-
-        .photo-label {
-            margin-bottom: 15px;
-            font-size: 18px;
-            color: #2d5016;
-            font-weight: 500;
-        }
-
-        .photo-container img {
-            width: 240px;
-            height: 320px;
-            object-fit: cover;
-            border: 4px solid #7fa055;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }
-
-        .question-mark {
-            position: absolute;
-            text-align: center;
-            opacity: 0;
-            transition: opacity 0.8s ease-in-out;
-            z-index: 2;
-            font-size: 120px;
-            color: #5a7a3d;
-            font-weight: 300;
-            line-height: 1;
-        }
-
-        .question-mark.visible {
-            opacity: 1;
-        }
-
-        #primary {
-            left: 50px;
-            top: 150px;
-        }
-
-        #secondary {
-            left: 500px;
-            top: 30px;
-        }
-
-        #graduation {
-            left: 950px;
-            top: 30px;
-        }
-
-        #question1 {
-            left: 530px;
-            top: 520px;
-        }
-
-        #question2 {
-            left: 980px;
-            top: 520px;
-        }
-
-        .story-section {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .story-section h2 {
-            font-size: 2rem;
-            color: var(--charcoal);
-            margin-bottom: 30px;
-            font-weight: 500;
-            text-align: center;
-        }
-
-        .story-content {
-            font-size: 18px;
-            line-height: 1.8;
-            color: #3d3d3d;
-            text-align: justify;
-        }
-
-        .story-content p {
-            margin-bottom: 20px;
-        }
-
-        /* Section fade-in on scroll */
-        .fade-in-section {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-        .fade-in-section.is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Sarah Rashid</a>
+    <nav aria-label="Main">
+        <div class="nav-inner">
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active">About</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="project.html">Project</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="project.html">Education project</a></li>
             </ul>
         </div>
     </nav>
 
-    <section class="section" style="background: linear-gradient(135deg, var(--primary-sage) 0%, var(--primary-teal) 100%); color: white; padding: var(--spacing-xl) 0 var(--spacing-xl) 0;">
-        <div class="container text-center" style="padding-top: var(--spacing-lg);">
-            <h1 style="color: white; margin-bottom: var(--spacing-md); line-height: 1.3;">About Me</h1>
-            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto; opacity: 0.95; color: white;">
-                My personal journey through education and the question that sparked this research
-            </p>
-        </div>
-    </section>
+    <main>
+        <section class="block">
+            <div class="wrap">
+                <div>
+                    <h1>About</h1>
 
-    <section class="section fade-in-section" style="background-color: var(--cream); padding: var(--spacing-lg) 0 var(--spacing-md) 0;">
-        <div class="timeline-container">
-            <svg class="timeline-svg">
-                <defs>
-                    <marker
-                        id="arrowhead"
-                        markerWidth="10"
-                        markerHeight="10"
-                        refX="9"
-                        refY="3"
-                        orient="auto">
-                        <polygon points="0 0, 10 3, 0 6" fill="#2d5016" />
-                    </marker>
-                </defs>
-                
-                <path
-                    id="arrow1"
-                    class="arrow-path"
-                    d="M 320 300 L 480 180"
-                    marker-end="url(#arrowhead)" />
-                
-                <path
-                    id="arrow2"
-                    class="arrow-path"
-                    d="M 760 240 L 920 240"
-                    marker-end="url(#arrowhead)" />
-                
-                <path
-                    id="arrow3"
-                    class="arrow-path"
-                    d="M 320 350 L 480 550"
-                    marker-end="url(#arrowhead)" />
-                
-                <path
-                    id="arrow4"
-                    class="arrow-path"
-                    d="M 760 600 L 920 600"
-                    marker-end="url(#arrowhead)" />
-            </svg>
-
-            <div id="primary" class="photo-container">
-                <div class="photo-label">First Day of Primary School</div>
-                <img src="aboutme/firstday_primary.jpg" alt="First day of primary school">
-            </div>
-
-            <div id="secondary" class="photo-container">
-                <div class="photo-label">First Day of Secondary School</div>
-                <img src="aboutme/firstday_secondary.jpg" alt="First day of secondary school">
-            </div>
-
-            <div id="graduation" class="photo-container">
-                <div class="photo-label">Graduating from LSE</div>
-                <img src="aboutme/graduation.jpg" alt="Graduation from LSE">
-            </div>
-
-            <div id="question1" class="question-mark">?</div>
-            <div id="question2" class="question-mark">?</div>
-        </div>
-    </section>
-
-    <section class="section fade-in-section" style="padding: var(--spacing-xl) 0 var(--spacing-xl) 0;">
-        <div class="story-section">
-            <h2 class="text-center mb-lg">My Personal Connection to the Research</h2>
-            
-            <div class="story-content">
-                <p>
-                    I attended a state primary school, but for secondary education, my family really wanted me to attend the independent school near us. It was definitely not something we could afford, so my mum went to the school to enquire about bursaries. The receptionist told her it would be very unlikely for me to receive one.
-                </p>
-                
-                <p>
-                    But I ended up getting a 100% bursary—tuition fees, school uniform, lunch, everything covered.
-                </p>
-                
-                <p>
-                    None of my friends went to this school. I would often wish that I could have gone to the same secondary school as them, sharing those formative years together.
-                </p>
-                
-                <p>
-                    But would I have had the same outcomes? This is the question that sparked my interest in this research.
-                </p>
-                
-                <p>
-                    Would I not have made it to LSE to complete my undergraduate and master's degrees? Does private schooling really have that much of an impact? Or would I have found another path to the same destination?
-                </p>
-                
-                <p>
-                    This project explores these questions not just for me, but for the thousands of students across England navigating an education system marked by profound inequality.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <section class="section fade-in-section" style="background-color: var(--cream);">
-        <div class="container-narrow">
-            <h2 class="text-center mb-lg">More About Me</h2>
-            <div style="font-size: 1.1rem; line-height: 1.8; color: var(--slate); text-align: justify; max-width: 800px; margin: 0 auto;">
-                <p style="margin-bottom: var(--spacing-md);">
-                    I am currently completing my MSc in Inequalities and Social Science at the London School of Economics. I graduated with a BSc in International Social and Public Policy, also from the LSE.
-                </p>
-                <p style="margin-bottom: var(--spacing-lg);">
-                    Much of my research is inspired by personal, lived experiences. A particular passion of mine is tackling menstrual health stigma amongst Bangladeshi women—a topic I explored in depth in my undergraduate dissertation.
-                </p>
-                
-                <div style="background: linear-gradient(135deg, var(--primary-sage) 0%, var(--primary-teal) 100%); border-radius: var(--radius-md); padding: var(--spacing-lg); text-align: center; margin: var(--spacing-lg) auto; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-                    <h3 style="color: white; margin-bottom: var(--spacing-sm); font-size: 1.3rem;">Undergraduate Dissertation</h3>
-                    <p style="color: white; opacity: 0.95; margin-bottom: var(--spacing-md); font-size: 1.05rem;">
-                        Menstrual Health Stigma Amongst Bangladeshi Women
+                    <p>
+                        I am a Policy Officer at the <a href="https://www.lse.ac.uk/school-of-public-policy/research/lse-growth-lab">LSE Growth Lab</a>, working on the Bloomberg LSE Mayoral Strategic Authorities (MSA) Programme, a joint initiative between LSE Cities and the School of Public Policy supporting English devolution and Mayoral Strategic Authorities. My work involves research, analysis and stakeholder engagement to help these authorities advance devolution and local priorities. You can also find me on my <a href="https://www.lse.ac.uk/people/sarah-rashid">LSE staff page</a>.
                     </p>
-                    <a href="papers/dissertation.pdf" target="_blank" class="btn" style="background-color: white; color: var(--primary-teal); font-weight: 600; display: inline-block;">
-                        View My Dissertation
-                    </a>
+
+                    <p>
+                        I hold an MSc in Inequalities and Social Science and a BSc in International Social and Public Policy, both from LSE. I was awarded the David Piachaud Prize for my undergraduate degree. My academic interests include gender inequality, menstrual health policy, UK welfare policy, and data visualisation for policy communication, themes I explored across my undergraduate and postgraduate dissertation research. My interactive project mapping independent schools and educational inequality in England was shortlisted for the Playfair Prize 2026.
+                    </p>
+
+                    <p>
+                        Before becoming Policy Officer, I worked as an Occasional Research Assistant at the LSE Growth Lab and in Professor Aaron Reeves’s office. Alongside my policy work, I am committed to public and community engagement, particularly youth mental health advocacy through NHS-affiliated advisory roles.
+                    </p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section fade-in-section">
-        <div class="container">
-            <h2 class="text-center mb-lg">Other Data Science Work</h2>
-            <div class="grid grid-3">
-                <div class="card">
-                    <a href="https://lse-ds105.github.io/ds105w-2025-group-project-json-derulo/home.html" target="_blank">
-                        <img src="aboutme/crypto.jpg" alt="Cryptocurrency analysis" style="height: 180px; width: 100%; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--spacing-sm); cursor: pointer; transition: transform 0.2s ease;">
-                    </a>
-                    <h3 class="card-title">Mimetic Behaviour in Digital Assets</h3>
-                    <p class="card-text">
-                        Group project exploring behavioural patterns and market dynamics in the cryptocurrency space using data science techniques.
-                    </p>
-                    <a href="https://lse-ds105.github.io/ds105w-2025-group-project-json-derulo/home.html" target="_blank" style="font-weight: 500; display: inline-block; margin-top: var(--spacing-sm); color: var(--primary-teal);">
-                        View Project →
-                    </a>
-                </div>
-
-                <div class="card">
-                    <a href="https://github.com/lse-ds105/mini-project-1-ds105w-2025-SarahRashid0" target="_blank">
-                        <img src="aboutme/weather.jpg" alt="Weather analysis" style="height: 180px; width: 100%; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--spacing-sm); cursor: pointer; transition: transform 0.2s ease;">
-                    </a>
-                    <h3 class="card-title">Extreme Weather Analysis</h3>
-                    <p class="card-text">
-                        Investigating extreme summer conditions across four world capitals, examining climate patterns and temperature trends.
-                    </p>
-                    <a href="https://github.com/lse-ds105/mini-project-1-ds105w-2025-SarahRashid0" target="_blank" style="font-weight: 500; display: inline-block; margin-top: var(--spacing-sm); color: var(--primary-teal);">
-                        View on GitHub →
-                    </a>
-                </div>
-
-                <div class="card">
-                    <a href="https://github.com/lse-ds105/mini-project-2-ds105w-2025-SarahRashid0" target="_blank">
-                        <img src="aboutme/reddit.jpg" alt="Reddit analysis" style="height: 180px; width: 100%; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--spacing-sm); cursor: pointer; transition: transform 0.2s ease;">
-                    </a>
-                    <h3 class="card-title">Political Engagement on Reddit</h3>
-                    <p class="card-text">
-                        Analysis of political discourse and engagement patterns on Reddit, exploring how online communities discuss political topics.
-                    </p>
-                    <a href="https://github.com/lse-ds105/mini-project-2-ds105w-2025-SarahRashid0" target="_blank" style="font-weight: 500; display: inline-block; margin-top: var(--spacing-sm); color: var(--primary-teal);">
-                        View on GitHub →
-                    </a>
+        <section class="band block">
+            <div class="wrap">
+                <div class="callout">
+                    <h3>Undergraduate dissertation</h3>
+                    <p>Menstrual health stigma amongst Bangladeshi women.</p>
+                    <a class="btn" href="papers/dissertation.pdf" target="_blank" rel="noopener">Read the dissertation (PDF)</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section fade-in-section" style="background: linear-gradient(135deg, var(--primary-sage) 0%, var(--primary-teal) 100%); color: white;">
-        <div class="container text-center">
-            <h2 style="color: white; margin-bottom: var(--spacing-md);">Let's Connect</h2>
-            <a href="https://www.linkedin.com/in/sarah-r-005a70204/" target="_blank" class="btn" style="background-color: white; color: var(--primary-teal); font-weight: 600;">
-                Connect on LinkedIn
-            </a>
-        </div>
-    </section>
+        <section class="block">
+            <div class="wrap">
+                <div class="measure">
+                    <h2>Elsewhere</h2>
+                    <ul>
+                        <li><a href="https://www.lse.ac.uk/people/sarah-rashid">LSE staff page</a></li>
+                        <li><a href="https://www.lse.ac.uk/school-of-public-policy/research/lse-growth-lab">LSE Growth Lab</a></li>
+                        <li><a href="https://www.linkedin.com/in/sarah-r-005a70204/">LinkedIn</a></li>
+                        <li><a href="https://github.com/SarahRashid0">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer>
-        <div class="container">
-            <p style="margin-bottom: var(--spacing-sm); color: var(--cream);">
-                Sarah Rashid | Data Visualisation Portfolio
+        <div class="wrap">
+            <p>Sarah Rashid</p>
+            <p class="small">
+                <a href="https://www.linkedin.com/in/sarah-r-005a70204/">LinkedIn</a> ·
+                <a href="https://github.com/SarahRashid0/SarahRashid0.github.io">GitHub</a> ·
+                <a href="https://www.lse.ac.uk/people/sarah-rashid">LSE staff page</a>
             </p>
-            <p style="font-size: 0.9rem; opacity: 0.8;">
-                <a href="https://www.linkedin.com/in/sarah-r-005a70204/">LinkedIn</a> | 
-                <a href="https://github.com/SarahRashid0/SarahRashid0.github.io.git">GitHub</a>
-            </p>
+            <details class="ai-disclosure">
+                <summary>Disclosure</summary>
+                <p>Generative AI tools were used to help with this website’s code, styling and copy-editing. All content and design decisions are my own.</p>
+            </details>
         </div>
-
-        <details class="ai-disclosure">
-            <summary>Disclosure</summary>
-            <p>Generative AI tools were used responsibly in the creation of this website for CSS styling and troubleshooting. All content and design decisions are my own.</p>
-        </details>
     </footer>
-
-    <script>
-        // Animation sequence with timings for timeline
-        const animationSequence = [
-            { id: 'primary', delay: 500 },
-            { id: 'arrow1', delay: 1300 },
-            { id: 'secondary', delay: 2100 },
-            { id: 'arrow2', delay: 2900 },
-            { id: 'graduation', delay: 3700 },
-            { id: 'arrow3', delay: 4500 },
-            { id: 'question1', delay: 5300 },
-            { id: 'arrow4', delay: 6100 },
-            { id: 'question2', delay: 6900 }
-        ];
-
-        // Function to show element
-        function showElement(id) {
-            const element = document.getElementById(id);
-            if (element) {
-                element.classList.add('visible');
-            }
-        }
-
-        // Start animation sequence when page loads
-        window.addEventListener('load', function() {
-            animationSequence.forEach(({ id, delay }) => {
-                setTimeout(() => showElement(id), delay);
-            });
-        });
-
-        // Fade-in scroll effect for sections
-        const faders = document.querySelectorAll('.fade-in-section');
-        
-        const appearOptions = {
-            threshold: 0.15,
-            rootMargin: "0px 0px -100px 0px"
-        };
-
-        const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) {
-                    return;
-                } else {
-                    entry.target.classList.add('is-visible');
-                    appearOnScroll.unobserve(entry.target);
-                }
-            });
-        }, appearOptions);
-
-        faders.forEach(fader => {
-            appearOnScroll.observe(fader);
-        });
-    </script>
 </body>
 </html>

@@ -5,30 +5,45 @@
   },
   "width": 300,
   "height": 300,
-  "mark": {"type": "line", "size": 2, "color": "steelblue", "point": true},
+  "mark": {
+    "type": "line",
+    "size": 2,
+    "color": "steelblue",
+    "point": true
+  },
   "encoding": {
     "x": {
       "field": "Year",
       "type": "temporal",
       "title": "",
-      "axis": {"labelFont": "Baskerville", "titleFont": "Baskerville"}
+      "axis": {
+        "labelFont": "Libre Baskerville, Baskerville, serif",
+        "titleFont": "Libre Baskerville, Baskerville, serif"
+      }
     },
     "y": {
       "field": "Coverage",
       "type": "quantitative",
       "title": "Safely Managed Water (%)",
-      "axis": {"labelFont": "Baskerville", "titleFont": "Baskerville"}
+      "axis": {
+        "labelFont": "Libre Baskerville, Baskerville, serif",
+        "titleFont": "Libre Baskerville, Baskerville, serif"
+      }
     }
   },
   "title": {
     "text": "Global Access to Safely Managed Drinking Water (2012–2024)",
-    "font": "Baskerville"
+    "font": "Libre Baskerville, Baskerville, serif"
   },
   "config": {
-    "background": "#FDFBF7",
+    "background": "#F5F1E8",
     "style": {
-      "guide-label": {"font": "Baskerville"},
-      "guide-title": {"font": "Baskerville"}
+      "guide-label": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      },
+      "guide-title": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      }
     }
   }
 }

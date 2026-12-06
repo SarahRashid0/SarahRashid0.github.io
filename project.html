@@ -3,411 +3,275 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project | Does Private Education Create Advantage or Reflect It?</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/svg+xml" href="icon.png">
-    <link rel="alternate icon" href="icon.png">
-
+    <title>Does private education create advantage or reflect it? | Sarah Rashid</title>
+    <link rel="icon" href="icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
     <script src="https://cdn.jsdelivr.net/npm/vega@5.33.1"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.23.0"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-embed@6.28.0"></script>
-    <style>
-        /* Section fade-in on scroll */
-        .fade-in-section {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-        
-        .fade-in-section.is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Smooth transitions for map switching */
-        .map-section {
-            transition: opacity 0.3s ease-in-out;
-        }
-
-        /* Lead paragraph styling */
-        .lead-text {
-            font-size: 1.3rem;
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto var(--spacing-lg);
-            color: var(--slate);
-            line-height: 1.8;
-        }
-
-        /* Explanatory text - bigger than normal paragraphs */
-        .explanatory-text {
-            font-size: 1.25rem;
-            line-height: 1.8;
-            color: var(--slate);
-            margin: var(--spacing-md) auto;
-        }
-
-        /* Transition sections - standalone moments */
-        .transition-section {
-            background: linear-gradient(135deg, var(--primary-sage) 0%, var(--primary-teal) 100%);
-            padding: var(--spacing-xl) 0;
-            text-align: center;
-        }
-
-        .transition-section h3 {
-            color: white;
-            font-size: 2rem;
-            font-style: normal;
-            max-width: 900px;
-            margin: 0 auto;
-            line-height: 1.5;
-        }
-    </style>
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <nav>
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Sarah Rashid</a>
+    <nav aria-label="Main">
+        <div class="nav-inner">
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="project.html" class="active">Project</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="project.html" aria-current="page">Education project</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="section" style="background: linear-gradient(135deg, var(--primary-sage) 0%, var(--primary-teal) 100%); color: white; padding: var(--spacing-xl) 0;">
-        <div class="container text-center" style="padding-top: var(--spacing-lg);">
-            <h1 style="color: white; margin-bottom: var(--spacing-md); line-height: 1.3;">
-                Does Private Education Create Advantage or Reflect It?
-            </h1>
-            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto; opacity: 0.95; color: white;">
-                A data-driven investigation into education and inequality in the UK
-            </p>
-        </div>
-    </section>
-
-    <!-- AIMS Section -->
-    <section class="section fade-in-section">
-        <div class="container-narrow" style="text-align: justify;">
-            <h2 style="text-align: center;">Aims</h2>
-            <p>
-                This project investigates whether independent schools in England create educational advantages or simply reflect existing socioeconomic privilege. Using data from over 1,600 independent schools, I examine geographic clustering patterns, historical cost trends, academic performance gaps, and statistical correlations to explore whether the "private school advantage" represents genuine value-added education or geographic sorting of already-privileged families.
-            </p>
-        </div>
-    </section>
-
-    <!-- SECTION 1: The Advantage is Real -->
-    <section class="section fade-in-section" style="background-color: var(--cream);">
-        <div class="container">
-            <h2 class="text-center mb-lg">The Advantage is Real</h2>
-
-            <!-- Academic Performance Gap -->
-            <h3 style="text-align: center; color: var(--primary-forest); margin-top: var(--spacing-xl); margin-bottom: var(--spacing-md);">
-                Academic Performance Gap
-            </h3>
-            
-            <p class="explanatory-text" style="text-align: center; max-width: 900px; margin-left: auto; margin-right: auto;">
-                Independent schools consistently outperform state-funded schools at both GCSE and A-level, with gaps of approximately 20–30 percentage points across top grade thresholds. This advantage persists across all years examined.
-            </p>
-
-            <div class="vis-center">
-                <div id="vis-dashboard"></div>
+    <main>
+        <!-- Title -->
+        <section class="project-hero">
+            <div class="wrap">
+                <span class="prize">Shortlisted for the Playfair Prize 2026</span>
+                <h1>Does private education create advantage or reflect it?</h1>
+                <p class="lede">An interactive investigation of independent schools in England and educational inequality.</p>
             </div>
-            
-            <p class="chart-note">
-                *Note: Results for 2020 and 2021 reflect centre/teacher-assessed grades during the COVID-19 pandemic when examinations were cancelled.
-            </p>
+        </section>
 
-            <!-- University Access Gap -->
-            <h3 style="text-align: center; color: var(--primary-forest); margin-top: var(--spacing-xl); margin-bottom: var(--spacing-md);">
-                University Access Gap
-            </h3>
-            
-            <p class="explanatory-text" style="text-align: center; max-width: 900px; margin-left: auto; margin-right: auto;">
-                Independent school students progress to high-tariff institutions (Russell Group and similar universities) at nearly three times the rate of state school students.
-            </p>
-
-            <div class="vis-center">
-                <div id="vis-university"></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Transition Section 1 -->
-    <section class="transition-section fade-in-section">
-        <div class="container">
-            <h3>These advantages are undeniable. But access to them is increasingly restricted...</h3>
-        </div>
-    </section>
-
-    <!-- SECTION 2: The Cost Barrier -->
-    <section class="section fade-in-section">
-        <div class="container">
-            <h2 class="text-center mb-lg">The Cost Barrier</h2>
-            
-            <h4 style="text-align: center; color: var(--primary-forest); margin-bottom: var(--spacing-md); font-weight: 500;">
-                Historical analysis of the nine Clarendon Schools reveals that fees have increased dramatically over 95 years, even after adjusting for inflation.
-            </h4>
-
-            <div class="vis-center">
-                <div id="vis-fees"></div>
-            </div>
-            
-            <p class="chart-note" style="font-size: 1.05rem;">
-                *Note: Boarding fees exclude Merchant Taylor's (as they dropped boarding). Day fees exclude Eton College, Harrow, and Winchester College (traditionally boarding-focused schools with limited or no day data).
-            </p>
-
-            <h4 style="text-align: center; color: var(--primary-forest); margin-top: var(--spacing-xl); margin-bottom: var(--spacing-md); font-weight: 500;">
-                Furthermore, bursary provision varies dramatically. Some elite schools dedicate substantial resources to financial aid, whilst others offer minimal support.
-            </h4>
-
-            <div class="vis-center">
-                <div id="vis-bursaries"></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Transition Section 2 -->
-    <section class="transition-section fade-in-section">
-        <div class="container">
-            <h3>These schools concentrate not just academically, but geographically...</h3>
-        </div>
-    </section>
-
-    <!-- SECTION 3: Geographic Clustering and Inequality -->
-    <section class="section fade-in-section" style="background-color: var(--cream);">
-        <div class="container">
-            <h2 class="text-center mb-lg">Geographic Clustering and Inequality</h2>
-            
-            <div style="display: grid; grid-template-columns: 1fr 2fr; gap: var(--spacing-xl); max-width: 1400px; margin: 0 auto; padding: 0 var(--spacing-md); align-items: start;">
-                <!-- Text Column -->
-                <div style="text-align: justify;">
-                    <div id="map-text-england" class="map-section active">
-                        <h3>Geographic Distribution</h3>
-                        <p>England's 1,613 independent schools are unevenly distributed across the country, with significant clustering in London.</p>
-                        <button onclick="showLondonMap()" style="margin-top: var(--spacing-md); padding: var(--spacing-xs) var(--spacing-sm); background-color: var(--primary-teal); color: white; border: none; border-radius: var(--radius-sm); cursor: pointer; font-family: var(--font-sans); font-weight: 500; transition: background-color 0.2s;">
-                            Zoom into London →
-                        </button>
+        <!-- Why I did this -->
+        <section class="band block">
+            <div class="wrap">
+                <h2>Why I did this</h2>
+                <div class="why-grid">
+                    <div class="measure">
+                        <p>
+                            I attended a state primary school, but for secondary education my family really wanted me to go to the independent school near us. We could not afford it, so my mum went to the school to ask about bursaries. The receptionist told her it was very unlikely I would receive one.
+                        </p>
+                        <p>
+                            I ended up with a 100% bursary: tuition fees, uniform, lunch, everything covered.
+                        </p>
+                        <p>
+                            None of my friends went to that school, and I often wished I could have gone to the same one as them. But would I have had the same outcomes? Would I still have made it to LSE for my undergraduate and master’s degrees, or would I have found another route to the same place?
+                        </p>
+                        <p>
+                            This project explores those questions beyond my own case, for the students across England who are navigating an education system marked by deep inequality.
+                        </p>
                     </div>
-                    <div id="map-text-london" class="map-section" style="display: none;">
-                        <h3>London's Concentration</h3>
-                        <p>Zooming into London reveals how independent schools cluster in wealthier boroughs with lower deprivation indices.</p>
-                        <button onclick="showEnglandMap()" style="margin-top: var(--spacing-md); padding: var(--spacing-xs) var(--spacing-sm); background-color: var(--primary-sage); color: white; border: none; border-radius: var(--radius-sm); cursor: pointer; font-family: var(--font-sans); font-weight: 500; transition: background-color 0.2s;">
-                            ← Back to England
-                        </button>
+                    <figure>
+                        <!-- Swap the file name below if you would rather use a different photo -->
+                        <img src="aboutme/firstday_secondary.jpg" alt="Sarah on her first day of secondary school" width="480" height="640">
+                        <figcaption>My first day of secondary school</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aims -->
+        <section class="block">
+            <div class="wrap">
+                <div class="measure">
+                    <h2>Aims</h2>
+                    <p>
+                        This project asks whether independent schools in England create educational advantage or mainly reflect existing socioeconomic privilege. Using data on more than 1,600 independent schools, I look at where they are, what they cost, how their pupils’ results compare with those of state-funded schools, and whether their local density is associated with state school performance once area characteristics are taken into account.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1. Outcomes -->
+        <section class="band block">
+            <div class="wrap">
+                <h2>Independent school pupils achieve higher results</h2>
+
+                <h3>Academic performance gap</h3>
+                <p class="chapter-lead">
+                    Independent schools consistently outperform state-funded schools at both GCSE and A-level, with gaps of roughly 20 to 30 percentage points across top grade thresholds. The gap appears in every year examined.
+                </p>
+                <div class="vis"><div id="vis-dashboard"></div></div>
+                <p class="note">Results for 2020 and 2021 reflect centre- or teacher-assessed grades during the COVID-19 pandemic, when examinations were cancelled. These figures compare raw results and do not account for differences in pupils’ prior attainment or family background, so they are not a measure of what schools add.</p>
+
+                <h3 style="margin-top: 3rem;">University access gap</h3>
+                <p class="chapter-lead">
+                    Independent school students progress to high-tariff institutions (Russell Group and similar universities) at nearly three times the rate of state school students.
+                </p>
+                <div class="vis"><div id="vis-university"></div></div>
+            </div>
+        </section>
+
+        <!-- 2. Cost -->
+        <section class="block">
+            <div class="wrap">
+                <h2>Access is increasingly restricted by cost</h2>
+                <p class="chapter-lead">
+                    Historical fees at the nine Clarendon Schools show that, even after adjusting for inflation, fees have risen sharply over 95 years.
+                </p>
+                <div class="vis"><div id="vis-fees"></div></div>
+                <p class="note">Boarding fees exclude Merchant Taylors’ (which dropped boarding). Day fees exclude Eton College, Harrow and Winchester College, which are traditionally boarding-focused and have limited or no day data.</p>
+
+                <p class="chapter-lead" style="margin-top: 3rem;">
+                    Bursary provision also varies widely. Some of these schools devote substantial resources to financial aid, while others offer little.
+                </p>
+                <div class="vis"><div id="vis-bursaries"></div></div>
+            </div>
+        </section>
+
+        <!-- 3. Geography -->
+        <section class="band block">
+            <div class="wrap">
+                <h2>Independent schools cluster geographically</h2>
+                <div class="map-switch">
+                    <div>
+                        <div id="map-text-england">
+                            <h3>Geographic distribution</h3>
+                            <p>England’s 1,613 independent schools are unevenly distributed, with a marked concentration in London.</p>
+                            <button class="btn" type="button" onclick="showLondonMap()">Zoom into London</button>
+                        </div>
+                        <div id="map-text-london" hidden>
+                            <h3>London’s concentration</h3>
+                            <p>In London, independent schools cluster in wealthier boroughs with lower deprivation scores.</p>
+                            <button class="btn btn-outline" type="button" onclick="showEnglandMap()">Back to England</button>
+                        </div>
+                    </div>
+                    <div>
+                        <div id="vis-england-map"></div>
+                        <div id="vis-london-map" hidden></div>
                     </div>
                 </div>
-                
-                <!-- Visualisation Column -->
-                <div>
-                    <div id="vis-england-map"></div>
-                    <div id="vis-london-map" style="display: none;"></div>
+            </div>
+        </section>
+
+        <!-- 4. Testing -->
+        <section class="block">
+            <div class="wrap">
+                <h2>Do independent schools create local advantage, or follow it?</h2>
+                <div class="measure">
+                    <p>
+                        The clustering raises a question: are independent schools found in high-performing areas because they raise standards there, or because privilege was already concentrated there?
+                    </p>
+
+                    <h3>A simple correlation</h3>
+                    <p>
+                        Across London boroughs, I found a moderate positive correlation (r = 0.380, p = 0.032) between independent school density and state school GCSE performance. This has two competing explanations:
+                    </p>
+                    <p>
+                        <strong>Creation:</strong> independent schools generate local benefits through competition, spillover effects or raised standards.
+                    </p>
+                    <p>
+                        <strong>Reflection:</strong> independent schools locate in areas where affluent, highly educated families, and so strong state schools, are already concentrated.
+                    </p>
+                </div>
+
+                <div class="vis"><div id="vis-simple-regression"></div></div>
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <a class="btn btn-outline" href="https://colab.research.google.com/drive/1GqzBS50zOAXpoO8LH0Ftn2dw0pW-J_BK?usp=sharing" target="_blank" rel="noopener">View the regression notebook</a>
+                </div>
+
+                <div class="measure">
+                    <h3>Adding controls</h3>
+                    <p>
+                        To see which explanation the data favour, I added four area-level controls: median household income, the share of adults with degree qualifications, average house prices, and the Index of Multiple Deprivation.
+                    </p>
+                </div>
+
+                <div class="vis"><div id="vis-multiple-regression"></div></div>
+
+                <div class="measure">
+                    <h3>What changed</h3>
+                    <ul class="stat-list">
+                        <li><span>Simple model: independent school coefficient</span><span>0.309 (R² = 0.145)</span></li>
+                        <li><span>With controls: independent school coefficient</span><span>0.111 (R² = 0.504)</span></li>
+                        <li><span>Change in coefficient</span><span>64% smaller</span></li>
+                    </ul>
+                    <p>
+                        Once area characteristics are included, the association shrinks by about two-thirds and the model explains far more of the variation in results. Deprivation (coefficient −0.866) and parental education (0.103) are much stronger predictors than independent school density.
+                    </p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Transition Section 3 -->
-    <section class="transition-section fade-in-section">
-        <div class="container">
-            <h3>This geographic pattern raises a critical question: are independent schools clustered in high-performing areas because they improve them, or because privilege was already concentrated there?</h3>
-        </div>
-    </section>
+        <!-- Conclusions -->
+        <section class="band block">
+            <div class="wrap">
+                <div class="measure">
+                    <h2>Conclusions</h2>
+                    <p>
+                        Independent school pupils achieve substantially higher results and progress to high-tariff universities at much higher rates. The geographic analysis suggests that these schools are concentrated in areas that were already advantaged, and that much of the raw association between independent school density and local state school results falls away once area deprivation and parental education are taken into account. This is consistent with independent schools mainly following advantage rather than creating it in their surroundings.
+                    </p>
 
-    <!-- SECTION 4: Disentangling Correlation from Causation -->
-    <section class="section fade-in-section">
-        <div class="container">
-            <h2 class="text-center mb-lg">Testing whether private schools create or reflect advantage</h2>
-
-            <!-- Establishing the Correlation -->
-            <div class="container-narrow" style="margin-bottom: var(--spacing-xl); text-align: justify;">
-                <h3 style="color: var(--primary-forest); margin-bottom: var(--spacing-md); text-align: center;">Establishing the Correlation</h3>
-                
-                <div style="text-align: center;">
-                    <a href="https://colab.research.google.com/drive/1GqzBS50zOAXpoO8LH0Ftn2dw0pW-J_BK?usp=sharing" target="_blank" class="btn btn-primary" style="display: inline-block; margin-top: var(--spacing-sm);">
-                        View Regression Notebook
-                    </a>
+                    <h3>What this analysis cannot show</h3>
+                    <ul>
+                        <li>It cannot establish causation. A smaller causal effect of independent schools on neighbouring state schools may remain, and the data cannot rule it out.</li>
+                        <li>The sample is small, at around 30 London boroughs, and borough averages can hide differences between neighbourhoods.</li>
+                        <li>Four controls will not capture everything that distinguishes areas, and I could not control for pupils’ prior attainment.</li>
+                        <li>The attainment gaps between independent and state schools compare different intakes, so they say little about how much value schools add.</li>
+                    </ul>
+                    <p>
+                        Future work could examine earnings outcomes, include prior attainment, and use finer geographic scales.
+                    </p>
                 </div>
-
-                <div class="vis-center">
-                    <div id="vis-simple-regression"></div>
-                </div>
-
-                <p style="line-height: 1.8; margin-top: var(--spacing-lg);">
-                    Initial analysis revealed a moderate positive correlation (r=0.380, p=0.032) between independent school density and state school GCSE performance across London boroughs. However, this correlation could reflect two competing explanations:
-                </p>
-                <p style="line-height: 1.8; margin-top: var(--spacing-sm);">
-                    <strong>Hypothesis A (Creation):</strong> Independent schools generate local benefits through competition, spillover effects, or raised standards.
-                </p>
-                <p style="line-height: 1.8;">
-                    <strong>Hypothesis B (Reflection):</strong> Independent schools locate in already-privileged areas where affluent, educated families—and consequently strong state schools—are already concentrated.
-                </p>
-
-                <h3 style="color: var(--primary-forest); margin: var(--spacing-xl) 0 var(--spacing-md); text-align: center;">Testing Through Multiple Regression</h3>
-                <p style="line-height: 1.8;">
-                    To distinguish between these explanations, I controlled for four socioeconomic factors: median household income, adults with degree qualifications, average house prices, and the Index of Multiple Deprivation. Does independent school density still predict state school performance after accounting for existing privilege structures?
-                </p>
-
-                <div class="vis-center">
-                    <div id="vis-multiple-regression"></div>
-                </div>
-
-                <h3 style="color: var(--primary-forest); margin: var(--spacing-xl) 0 var(--spacing-md); text-align: center;">The Results</h3>
-                <p style="line-height: 1.8;">
-                    The multiple regression revealed a dramatic shift:
-                </p>
-                <ul style="line-height: 1.8; margin: var(--spacing-sm) 0;">
-                    <li><strong>Simple model:</strong> Coefficient = 0.309 (R² = 0.145)</li>
-                    <li><strong>Controlled model:</strong> Coefficient = 0.111 (R² = 0.504)</li>
-                    <li><strong>Change:</strong> 64% reduction in effect size</li>
-                </ul>
-                <p style="line-height: 1.8;">
-                    The model's explanatory power more than tripled (R² = 0.504), with socioeconomic factors—particularly deprivation (coefficient: -0.866) and parental education (coefficient: 0.103)—emerging as far stronger predictors than independent school density.
-                </p>
-
-                <h3 style="color: var(--primary-forest); margin: var(--spacing-xl) 0 var(--spacing-md); text-align: center;">Interpretation</h3>
-                <p style="line-height: 1.8;">
-                    These results support Hypothesis B: independent schools predominantly reflect rather than create geographic advantage. Once we account for family wealth, parental education, and area deprivation, independent school density contributes minimally to state school outcomes. The apparent correlation in the simple model was spurious—both variables are products of underlying privilege structures rather than one causing the other.
-                </p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- CONCLUSIONS Section -->
-    <section class="section fade-in-section" style="background-color: var(--cream);">
-        <div class="container-narrow" style="text-align: justify;">
-            <h2 style="text-align: center;">Conclusions</h2>
-            <p>
-                Private education both creates and reflects advantage. Independent schools produce superior outcomes (20–30 percentage point gaps, triple university access rates), but multiple regression revealed that controlling for socioeconomic factors reduced the independent school coefficient by 64% whilst explanatory power tripled (R²=0.504). Private schools cluster in already-advantaged areas. Area deprivation and parental education predict outcomes far more strongly than school density. Future research could examine earnings outcomes, control for prior attainment, or investigate finer spatial scales.
-            </p>
-        </div>
-    </section>
-
-    <!-- DATA Section -->
-    <section class="section fade-in-section">
-        <div class="container-narrow" style="text-align: justify;">
-            <h2 style="text-align: center;">Data</h2>
-            <p>
-                Data was sourced from UK government datasets and historical archives. Independent school locations came from DfE's GIAS service. Academic performance data came from Ofqual and DfE statistics (2019–2025). University progression and socioeconomic variables were accessed through DfE and ONS sources. Historical fee data was manually compiled using Wayback Machine web archives when school websites were unavailable.
-            </p>
-            <p>
-                Key technical matters included converting coordinates from British National Grid to WGS84 latitude/longitude using pyproj, and locating disparate historical sources. Initial ONS API automation was explored, though direct CSV downloads proved more reliable.
-            </p>
-            
-            <p style="text-align: center; margin-top: var(--spacing-md);">
-                <a href="data.html" style="color: var(--primary-teal); text-decoration: underline; font-weight: 500; font-size: 1.1rem;">
-                    View detailed data collection methodology and sources →
-                </a>
-            </p>
-        </div>
-    </section>
-
-    <!-- TOOLS Section -->
-    <section class="section fade-in-section" style="background-color: var(--cream);">
-        <div class="container-narrow" style="text-align: justify;">
-            <h2 style="text-align: center;">Tools & Methodology</h2>
-            <p>
-                Data cleaning and analysis were performed using Python (pandas, scipy.stats, sklearn) within Google Colab environments. Geographic coordinates required transformation from British National Grid to WGS84 for web mapping compatibility. Historical fees underwent inflation adjustment to 2025 prices using Bank of England multipliers. Statistical analysis employed Pearson's correlation and multiple linear regression through scipy and sklearn.
-            </p>
-            <p>
-                Visualisations were built using Vega-Lite specifications, chosen for their interactive capabilities. Each chart incorporates interactive elements to enhance data exploration. The website is hosted via GitHub Pages, with all code and datasets publicly accessible for full reproducibility.
-            </p>
-            <p>
-                Key technical challenges included missing historical data, data type mismatches (GSS vs numeric codes), map rendering with 1,600+ points. These were addressed through strategic filtering, explicit type conversions, and layered visualisation approaches.
-            </p>
-        </div>
-    </section>
-
-    <!-- Repository Link -->
-    <section class="section" style="background: linear-gradient(135deg, var(--primary-sage) 0%, var(--primary-teal) 100%); color: white;">
-        <div class="container text-center">
-            <h2 style="color: white; margin-bottom: var(--spacing-md);">Open Data & Code</h2>
-            <p style="font-size: 1.1rem; max-width: 700px; margin: 0 auto var(--spacing-md); opacity: 0.95; color: white">
-                All data, code, and visualisations are publicly accessible for reproducibility and further research.
-            </p>
-            <div style="display: flex; gap: var(--spacing-sm); justify-content: center; flex-wrap: wrap;">
-                <a href="https://github.com/SarahRashid0/SarahRashid0.github.io" target="_blank" class="btn" style="background-color: white; color: var(--primary-teal);">
-                    View GitHub Repository
-                </a>
-                <a href="https://colab.research.google.com/drive/1GqzBS50zOAXpoO8LH0Ftn2dw0pW-J_BK?usp=sharing" target="_blank" class="btn" style="background-color: white; color: var(--primary-teal);">
-                    View Regression Notebook
-                </a>
+        <!-- Data and methods -->
+        <section class="block">
+            <div class="wrap">
+                <div class="measure">
+                    <h2>Data and methods</h2>
+                    <p>
+                        Independent school locations come from the Department for Education’s Get Information About Schools service. Attainment data came from Ofqual and DfE statistics (2019 to 2025), and university progression and socioeconomic variables from DfE and ONS sources. Historical fees were compiled manually, using Wayback Machine archives where school websites were unavailable, and adjusted to 2025 prices using Bank of England multipliers.
+                    </p>
+                    <p>
+                        Analysis was done in Python (pandas, scipy.stats, scikit-learn) in Google Colab, using Pearson’s correlation and multiple linear regression. Coordinates were converted from British National Grid to WGS84 with pyproj. Visualisations are built in Vega-Lite and hosted on GitHub Pages, with code and data publicly available.
+                    </p>
+                    <p>
+                        <a href="data.html">Detailed data sources and collection notes</a>
+                    </p>
+                    <div class="link-row">
+                        <a class="btn" href="https://github.com/SarahRashid0/SarahRashid0.github.io" target="_blank" rel="noopener">GitHub repository</a>
+                        <a class="btn btn-outline" href="https://colab.research.google.com/drive/1GqzBS50zOAXpoO8LH0Ftn2dw0pW-J_BK?usp=sharing" target="_blank" rel="noopener">Regression notebook</a>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer>
-        <div class="container">
-            <p style="margin-bottom: var(--spacing-sm); color: var(--cream);">
-                Sarah Rashid | Data Visualisation Portfolio
+        <div class="wrap">
+            <p>Sarah Rashid</p>
+            <p class="small">
+                <a href="https://www.linkedin.com/in/sarah-r-005a70204/">LinkedIn</a> ·
+                <a href="https://github.com/SarahRashid0/SarahRashid0.github.io">GitHub</a> ·
+                <a href="https://www.lse.ac.uk/people/sarah-rashid">LSE staff page</a>
             </p>
-            <p style="font-size: 0.9rem; opacity: 0.8;">
-                <a href="https://www.linkedin.com/in/sarah-r-005a70204/">LinkedIn</a> | 
-                <a href="https://github.com/SarahRashid0/SarahRashid0.github.io.git">GitHub</a>
-            </p>
+            <details class="ai-disclosure">
+                <summary>Disclosure</summary>
+                <p>Generative AI tools were used to help with this website’s code, styling and copy-editing. All content and design decisions are my own.</p>
+            </details>
         </div>
-
-        <details class="ai-disclosure">
-            <summary>Disclosure</summary>
-            <p>Generative AI tools were used responsibly in the creation of this website for CSS styling and troubleshooting. All content and design decisions are my own.</p>
-        </details>
     </footer>
 
     <script>
-        // Fade-in scroll effect
-        const faders = document.querySelectorAll('.fade-in-section');
-        
-        const appearOptions = {
-            threshold: 0.15,
-            rootMargin: "0px 0px -100px 0px"
+        const drawCharts = () => {
+            vegaEmbed('#vis-dashboard', 'website/visualisations/dashboard.json');
+            vegaEmbed('#vis-university', 'website/visualisations/university_progression_slider.json');
+            vegaEmbed('#vis-fees', 'website/visualisations/clarendon_fees_timeline.json');
+            vegaEmbed('#vis-bursaries', 'website/visualisations/clarendon_bursaries.json');
+            vegaEmbed('#vis-england-map', 'website/visualisations/england_independent_schools_map.json');
+            vegaEmbed('#vis-london-map', 'website/visualisations/london_imd_schools_map.json');
+            vegaEmbed('#vis-simple-regression', 'website/visualisations/london_correlation_scatter.json');
+            vegaEmbed('#vis-multiple-regression', 'website/visualisations/multiple_regression.json');
         };
+        // Wait for the web font so chart text renders in Libre Baskerville
+        Promise.all([document.fonts.load('12px "Libre Baskerville"'), document.fonts.load('700 12px "Libre Baskerville"')]).then(drawCharts, drawCharts);
 
-        const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) {
-                    return;
-                } else {
-                    entry.target.classList.add('is-visible');
-                    appearOnScroll.unobserve(entry.target);
-                }
-            });
-        }, appearOptions);
-
-        faders.forEach(fader => {
-            appearOnScroll.observe(fader);
-        });
-
-        // Load all visualizations
-        vegaEmbed('#vis-dashboard', 'website/visualisations/dashboard.json');
-        vegaEmbed('#vis-university', 'website/visualisations/university_progression_slider.json');
-        vegaEmbed('#vis-fees', 'website/visualisations/clarendon_fees_timeline.json');
-        vegaEmbed('#vis-bursaries', 'website/visualisations/clarendon_bursaries.json');
-        vegaEmbed('#vis-england-map', 'website/visualisations/england_independent_schools_map.json');
-        vegaEmbed('#vis-london-map', 'website/visualisations/london_imd_schools_map.json');
-        vegaEmbed('#vis-simple-regression', 'website/visualisations/london_correlation_scatter.json');
-        vegaEmbed('#vis-multiple-regression', 'website/visualisations/multiple_regression.json');
-
-        // Map navigation functions
         function showLondonMap() {
-            document.getElementById('map-text-england').style.display = 'none';
-            document.getElementById('map-text-london').style.display = 'block';
-            document.getElementById('vis-england-map').style.display = 'none';
-            document.getElementById('vis-london-map').style.display = 'block';
+            document.getElementById('map-text-england').hidden = true;
+            document.getElementById('map-text-london').hidden = false;
+            document.getElementById('vis-england-map').hidden = true;
+            document.getElementById('vis-london-map').hidden = false;
         }
-
         function showEnglandMap() {
-            document.getElementById('map-text-england').style.display = 'block';
-            document.getElementById('map-text-london').style.display = 'none';
-            document.getElementById('vis-england-map').style.display = 'block';
-            document.getElementById('vis-london-map').style.display = 'none';
+            document.getElementById('map-text-england').hidden = false;
+            document.getElementById('map-text-london').hidden = true;
+            document.getElementById('vis-england-map').hidden = false;
+            document.getElementById('vis-london-map').hidden = true;
         }
     </script>
 </body>

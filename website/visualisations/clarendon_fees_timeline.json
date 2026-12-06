@@ -2,21 +2,34 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "config": {
     "background": "#FDFBF7",
-    "font": "Baskerville, sans-serif",
-    "view": { "stroke": "transparent", "fill": "#FDFBF7" },
-    "range": {"category": {"scheme": "brownbluegreen"}},
-    "point": {"filled": true, "opacity": 0.95},
+    "font": "Libre Baskerville, Baskerville, serif",
+    "view": {
+      "stroke": "transparent",
+      "fill": "#FDFBF7"
+    },
+    "range": {
+      "category": {
+        "scheme": "brownbluegreen"
+      }
+    },
+    "point": {
+      "filled": true,
+      "opacity": 0.95
+    },
     "axis": {
       "labelColor": "#5a6b5a",
       "labelFontSize": 11,
-      "labelFont": "Baskerville, sans-serif",
+      "labelFont": "Libre Baskerville, Baskerville, serif",
       "labelOpacity": 0.7,
       "tickColor": "#5a6b5a",
       "tickOpacity": 0.5,
       "domainColor": "#5a6b5a",
       "domainOpacity": 0.5,
       "gridColor": "#5a6b5a",
-      "gridDash": [2, 2],
+      "gridDash": [
+        2,
+        2
+      ],
       "gridOpacity": 0.5,
       "title": null,
       "titleColor": "#5a6b5a",
@@ -25,7 +38,10 @@
     },
     "axisYQuantitative": {
       "gridColor": "#5a6b5a",
-      "gridDash": [1, 5],
+      "gridDash": [
+        1,
+        5
+      ],
       "gridOpacity": 0.5,
       "ticks": false,
       "labelPadding": 5,
@@ -37,7 +53,7 @@
       "titleY": -5
     },
     "legend": {
-      "titleFont": "Baskerville, sans-serif",
+      "titleFont": "Libre Baskerville, Baskerville, serif",
       "titleFontSize": 14,
       "titleColor": "#2d3e2d",
       "title": null,
@@ -45,7 +61,7 @@
       "labelFontSize": 12
     },
     "title": {
-      "font": "Baskerville, sans-serif",
+      "font": "Libre Baskerville, Baskerville, serif",
       "fontSize": 18,
       "color": "#2d3e2d",
       "subtitleFontSize": 14,
@@ -71,28 +87,63 @@
       "value": "Boarding",
       "bind": {
         "input": "select",
-        "options": ["Boarding", "Day"],
-        "labels": ["Boarding fees (8 schools)", "Day fees (6 schools)"],
+        "options": [
+          "Boarding",
+          "Day"
+        ],
+        "labels": [
+          "Boarding fees (8 schools)",
+          "Day fees (6 schools)"
+        ],
         "name": "Select fee type: "
       }
     },
     {
       "name": "hover",
-      "select": {"type": "point", "fields": ["School"], "on": "pointerover"},
-      "value": [{"School": "None"}]
+      "select": {
+        "type": "point",
+        "fields": [
+          "School"
+        ],
+        "on": "pointerover"
+      },
+      "value": [
+        {
+          "School": "None"
+        }
+      ]
     }
   ],
   "transform": [
     {
       "fold": [
-        "Boarding_1930", "Boarding_1940", "Boarding_1950", "Boarding_1960",
-        "Boarding_1970", "Boarding_1980", "Boarding_1990", "Boarding_2000",
-        "Boarding_2010", "Boarding_2020", "Boarding_2025",
-        "Day_1930", "Day_1940", "Day_1950", "Day_1960",
-        "Day_1970", "Day_1980", "Day_1990", "Day_2000",
-        "Day_2010", "Day_2020", "Day_2025"
+        "Boarding_1930",
+        "Boarding_1940",
+        "Boarding_1950",
+        "Boarding_1960",
+        "Boarding_1970",
+        "Boarding_1980",
+        "Boarding_1990",
+        "Boarding_2000",
+        "Boarding_2010",
+        "Boarding_2020",
+        "Boarding_2025",
+        "Day_1930",
+        "Day_1940",
+        "Day_1950",
+        "Day_1960",
+        "Day_1970",
+        "Day_1980",
+        "Day_1990",
+        "Day_2000",
+        "Day_2010",
+        "Day_2020",
+        "Day_2025"
       ],
-      "as": ["fee_column", "fee"]
+      "as": [
+        "fee_column",
+        "fee"
+      ]
     },
     {
       "calculate": "split(datum.fee_column, '_')[0]",
@@ -118,6 +169,10 @@
     },
     {
       "filter": "fee_type == 'Boarding' ? datum.School != 'Merchant Taylor\\'s' : (datum.School != 'Eton College' && datum.School != 'Winchester College' && datum.School != 'Harrow')"
+    },
+    {
+      "calculate": "replace(datum['School'], /'/g, '’')",
+      "as": "School"
     }
   ],
   "mark": "area",
@@ -131,16 +186,36 @@
         "grid": false,
         "format": "%Y",
         "values": [
-          {"year": 1940},
-          {"year": 1950},
-          {"year": 1960},
-          {"year": 1970},
-          {"year": 1980},
-          {"year": 1990},
-          {"year": 2000},
-          {"year": 2010},
-          {"year": 2020},
-          {"year": 2025}
+          {
+            "year": 1940
+          },
+          {
+            "year": 1950
+          },
+          {
+            "year": 1960
+          },
+          {
+            "year": 1970
+          },
+          {
+            "year": 1980
+          },
+          {
+            "year": 1990
+          },
+          {
+            "year": 2000
+          },
+          {
+            "year": 2010
+          },
+          {
+            "year": 2020
+          },
+          {
+            "year": 2025
+          }
         ]
       }
     },
@@ -158,13 +233,29 @@
       }
     },
     "opacity": {
-      "condition": {"param": "hover", "value": 1},
+      "condition": {
+        "param": "hover",
+        "value": 1
+      },
       "value": 0.7
     },
     "tooltip": [
-      {"field": "School", "type": "nominal", "title": "School"},
-      {"field": "year", "type": "ordinal", "title": "Year"},
-      {"field": "fee_numeric", "type": "quantitative", "title": "Annual fee (£)", "format": ",.0f"}
+      {
+        "field": "School",
+        "type": "nominal",
+        "title": "School"
+      },
+      {
+        "field": "year",
+        "type": "ordinal",
+        "title": "Year"
+      },
+      {
+        "field": "fee_numeric",
+        "type": "quantitative",
+        "title": "Annual fee (£)",
+        "format": ",.0f"
+      }
     ]
   }
 }

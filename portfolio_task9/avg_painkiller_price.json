@@ -5,14 +5,14 @@
     "anchor": "start",
     "fontSize": 18,
     "fontWeight": "bold",
-    "font": "Baskerville",
+    "font": "Libre Baskerville, Baskerville, serif",
     "subtitle": [
       "Average prices over time",
-      "Source: Source: ONS microdata via Davies"
+      "Source: ONS microdata via Davies"
     ],
     "subtitleFontSize": 13,
     "subtitleColor": "#666",
-    "subtitleFont": "Baskerville"
+    "subtitleFont": "Libre Baskerville, Baskerville, serif"
   },
   "width": 500,
   "height": 300,
@@ -36,13 +36,24 @@
       "value": "All",
       "bind": {
         "input": "select",
-        "options": ["All", "London", "Northern Ireland", "Scotland", "Wales"],
+        "options": [
+          "All",
+          "London",
+          "Northern Ireland",
+          "Scotland",
+          "Wales"
+        ],
         "name": "Select Region:"
       }
     },
     {
       "name": "regionSelect",
-      "select": {"type": "point", "fields": ["region_name"]},
+      "select": {
+        "type": "point",
+        "fields": [
+          "region_name"
+        ]
+      },
       "bind": "legend"
     }
   ],
@@ -65,8 +76,17 @@
       "filter": "regionFilter == 'All' || datum.region_name == regionFilter"
     },
     {
-      "aggregate": [{"op": "mean", "field": "price_num", "as": "avg_price"}],
-      "groupby": ["year", "region_name"]
+      "aggregate": [
+        {
+          "op": "mean",
+          "field": "price_num",
+          "as": "avg_price"
+        }
+      ],
+      "groupby": [
+        "year",
+        "region_name"
+      ]
     }
   ],
   "mark": {
@@ -88,10 +108,15 @@
         "format": "d",
         "orient": "bottom",
         "tickCount": 10,
-        "titleFont": "Baskerville",
-        "labelFont": "Baskerville"
+        "titleFont": "Libre Baskerville, Baskerville, serif",
+        "labelFont": "Libre Baskerville, Baskerville, serif"
       },
-      "scale": {"domain": [1997, 2025]}
+      "scale": {
+        "domain": [
+          1997,
+          2025
+        ]
+      }
     },
     "y": {
       "field": "avg_price",
@@ -100,49 +125,79 @@
       "axis": {
         "grid": true,
         "format": ".2f",
-        "titleFont": "Baskerville",
-        "labelFont": "Baskerville"
+        "titleFont": "Libre Baskerville, Baskerville, serif",
+        "labelFont": "Libre Baskerville, Baskerville, serif"
       },
-      "scale": {"zero": false}
+      "scale": {
+        "zero": false
+      }
     },
     "color": {
       "field": "region_name",
       "type": "nominal",
       "scale": {
-        "domain": ["London", "Northern Ireland", "Scotland", "Wales"],
-        "range": ["#e74c3c", "#3498db", "#2ecc71", "#f39c12"]
+        "domain": [
+          "London",
+          "Northern Ireland",
+          "Scotland",
+          "Wales"
+        ],
+        "range": [
+          "#e74c3c",
+          "#3498db",
+          "#2ecc71",
+          "#f39c12"
+        ]
       },
       "title": "Region",
       "legend": {
         "orient": "bottom",
         "direction": "horizontal",
         "titleOrient": "left",
-        "titleFont": "Baskerville",
-        "labelFont": "Baskerville"
+        "titleFont": "Libre Baskerville, Baskerville, serif",
+        "labelFont": "Libre Baskerville, Baskerville, serif"
       }
     },
     "opacity": {
-      "condition": {"param": "regionSelect", "value": 1},
+      "condition": {
+        "param": "regionSelect",
+        "value": 1
+      },
       "value": 0.2
     },
     "tooltip": [
-      {"field": "region_name", "type": "nominal", "title": "Region"},
-      {"field": "year", "type": "quantitative", "title": "Year"},
-      {"field": "avg_price", "type": "quantitative", "format": ".3f", "title": "Average Price"}
+      {
+        "field": "region_name",
+        "type": "nominal",
+        "title": "Region"
+      },
+      {
+        "field": "year",
+        "type": "quantitative",
+        "title": "Year"
+      },
+      {
+        "field": "avg_price",
+        "type": "quantitative",
+        "format": ".3f",
+        "title": "Average Price"
+      }
     ]
   },
   "config": {
-    "background": "#FDFBF7",
-    "view": {"stroke": null},
-    "font": "Baskerville",
+    "background": "#F5F1E8",
+    "view": {
+      "stroke": null
+    },
+    "font": "Libre Baskerville, Baskerville, serif",
     "axis": {
       "titleFontSize": 14,
       "labelFontSize": 12,
       "gridColor": "#E5E5E5",
       "titleColor": "#1a1a1a",
       "titleFontWeight": "normal",
-      "titleFont": "Baskerville",
-      "labelFont": "Baskerville"
+      "titleFont": "Libre Baskerville, Baskerville, serif",
+      "labelFont": "Libre Baskerville, Baskerville, serif"
     },
     "legend": {
       "titleFontSize": 13,
@@ -151,12 +206,16 @@
       "symbolStrokeWidth": 3,
       "symbolSize": 200,
       "labelLimit": 150,
-      "titleFont": "Baskerville",
-      "labelFont": "Baskerville"
+      "titleFont": "Libre Baskerville, Baskerville, serif",
+      "labelFont": "Libre Baskerville, Baskerville, serif"
     },
     "style": {
-      "guide-label": {"font": "Baskerville"},
-      "guide-title": {"font": "Baskerville"}
+      "guide-label": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      },
+      "guide-title": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      }
     }
   }
 }

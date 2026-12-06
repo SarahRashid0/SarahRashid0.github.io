@@ -5,9 +5,9 @@
     "subtitle": "Controlling for income, education, house prices, and deprivation",
     "fontSize": 18,
     "anchor": "start",
-    "font": "Baskerville, sans-serif",
+    "font": "Libre Baskerville, Baskerville, serif",
     "color": "#2d3e2d",
-    "subtitleFont": "Baskerville, sans-serif",
+    "subtitleFont": "Libre Baskerville, Baskerville, serif",
     "subtitleColor": "#5a6b5a",
     "subtitleFontSize": 14
   },
@@ -29,10 +29,15 @@
           "field": "gcse_grade5_pct",
           "type": "quantitative",
           "title": "Actual GCSE Grade 5+ (%)",
-          "scale": {"domain": [40, 75]},
+          "scale": {
+            "domain": [
+              40,
+              75
+            ]
+          },
           "axis": {
-            "labelFont": "Baskerville, sans-serif",
-            "titleFont": "Baskerville, sans-serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif",
             "labelColor": "#2d3e2d",
             "titleColor": "#2d3e2d"
           }
@@ -41,19 +46,40 @@
           "field": "predicted_gcse",
           "type": "quantitative",
           "title": "Predicted GCSE Grade 5+ (%)",
-          "scale": {"domain": [40, 75]},
+          "scale": {
+            "domain": [
+              40,
+              75
+            ]
+          },
           "axis": {
-            "labelFont": "Baskerville, sans-serif",
-            "titleFont": "Baskerville, sans-serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif",
             "labelColor": "#2d3e2d",
             "titleColor": "#2d3e2d"
           }
         },
-        "color": {"value": "#4a7c7c"},
+        "color": {
+          "value": "#4a7c7c"
+        },
         "tooltip": [
-          {"field": "Name", "type": "nominal", "title": "Borough"},
-          {"field": "gcse_grade5_pct", "type": "quantitative", "title": "Actual (%)", "format": ".1f"},
-          {"field": "predicted_gcse", "type": "quantitative", "title": "Predicted (%)", "format": ".1f"}
+          {
+            "field": "Name",
+            "type": "nominal",
+            "title": "Borough"
+          },
+          {
+            "field": "gcse_grade5_pct",
+            "type": "quantitative",
+            "title": "Actual (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "predicted_gcse",
+            "type": "quantitative",
+            "title": "Predicted (%)",
+            "format": ".1f"
+          }
         ]
       }
     },
@@ -61,18 +87,33 @@
       "mark": {
         "type": "line",
         "color": "#8b4513",
-        "strokeDash": [5, 5],
+        "strokeDash": [
+          5,
+          5
+        ],
         "strokeWidth": 2
       },
       "data": {
         "values": [
-          {"x": 40, "y": 40},
-          {"x": 75, "y": 75}
+          {
+            "x": 40,
+            "y": 40
+          },
+          {
+            "x": 75,
+            "y": 75
+          }
         ]
       },
       "encoding": {
-        "x": {"field": "x", "type": "quantitative"},
-        "y": {"field": "y", "type": "quantitative"}
+        "x": {
+          "field": "x",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        }
       }
     },
     {
@@ -82,23 +123,36 @@
         "baseline": "top",
         "dx": 5,
         "fontSize": 13,
-        "font": "Baskerville, sans-serif",
+        "font": "Libre Baskerville, Baskerville, serif",
         "color": "#5a6b5a"
       },
       "data": {
         "values": [
-          {"labelXYZ": ["R² = 0.504", "Adjusted R² = 0.408"]}  
+          {
+            "labelXYZ": [
+              "R² = 0.504",
+              "Adjusted R² = 0.408"
+            ]
+          }
         ]
       },
-       "encoding": {
-            "x": {"value": 10},
-            "y": {"value": 10},
-            "text": {"field": "labelXYZ"}
+      "encoding": {
+        "x": {
+          "value": 10
+        },
+        "y": {
+          "value": 10
+        },
+        "text": {
+          "field": "labelXYZ"
         }
+      }
     }
   ],
   "config": {
     "background": "#FDFBF7",
-    "view": {"stroke": null}
+    "view": {
+      "stroke": null
+    }
   }
 }

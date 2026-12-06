@@ -3,188 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sarah Rashid | Data Visualisation Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-
-    <link rel="icon" type="image/svg+xml" href="icon.png">
-    <link rel="alternate icon" href="icon.png">
-
-    <!-- Import Inter font from Google Fonts -->
+    <title>Sarah Rashid | Policy Officer, LSE Growth Lab</title>
+    <meta name="description" content="Sarah Rashid is a Policy Officer at the LSE Growth Lab, working on the Bloomberg LSE Mayoral Strategic Authorities Programme.">
+    <link rel="icon" href="icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        /* Section fade-in on scroll */
-        .fade-in-section {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-        
-        .fade-in-section.is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <nav>
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Sarah Rashid</a>
+    <nav aria-label="Main">
+        <div class="nav-inner">
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="project.html">Project</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="project.html">Education project</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="section" style="background: linear-gradient(135deg, var(--primary-sage) 0%, var(--primary-teal) 100%); color: white; padding: var(--spacing-xl) 0;">
-        <div class="container text-center" style="padding-top: var(--spacing-lg);">
-            <h1 style="color: white; margin-bottom: var(--spacing-md); line-height: 1.3;">
-                Welcome
-            </h1>
-            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto; opacity: 0.95; color: white;">
-                
-                I'm Sarah, a student exploring how data visualisation can illuminate patterns of inequality in education. This portfolio showcases my work in the Data Visualisation module, with a particular focus on understanding whether independent schools create educational advantages or simply reflect the privilege of already-advantaged areas.
-
-            </p>
-        </div>
-    </section>
-
-    <!-- Featured Work Cards -->
-    <section class="section fade-in-section" style="background-color: var(--cream);">
-        <div class="container">
-            <h2 class="text-center mb-lg">PP434 Coursework</h2>
-            <div class="grid grid-3">
-
-                <!-- Card 1: About -->
-                <div class="card">
-                    <a href="about.html">
-                        <img src="home/me.jpg" alt="Sarah Rashid" style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--spacing-sm); cursor: pointer;">
-                    </a>
-                    <h3 class="card-title">My Story</h3>
-                    <p class="card-text">
-                        Learn about my personal connection to this research, including my experience attending 
-                        independent school on a full bursary and what drives my interest in educational access.
+    <main>
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div>
+                    <h1>Sarah Rashid</h1>
+                    <p class="role">Policy Officer, Bloomberg LSE Mayoral Strategic Authorities Programme</p>
+                    <p>
+                        I work at the <a href="https://www.lse.ac.uk/school-of-public-policy/research/lse-growth-lab">LSE Growth Lab</a>, supporting English devolution through research, analysis and stakeholder engagement. My academic interests are gender inequality, menstrual health policy, UK welfare policy, and using data visualisation to communicate policy.
                     </p>
-                    <a href="about.html" style="font-weight: 500; display: inline-block; margin-top: var(--spacing-sm); color: var(--primary-teal);">
-                        Read More →
-                    </a>
+                    <div class="link-row">
+                        <a class="btn" href="about.html">About me</a>
+                    </div>
                 </div>
-
-                <!-- Card 2: Portfolio -->
-                <div class="card">
-                    <a href="portfolio.html">
-                        <img src="home/portfolio.jpg" alt="Portfolio tasks showcase" style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--spacing-sm); cursor: pointer;">
-                    </a>
-                    <h3 class="card-title">Portfolio Tasks</h3>
-                    <p class="card-text">
-                        A collection of ten weekly technical challenges covering web development, data visualisation, 
-                        APIs, scrapers, and interactive design throughout the module.
-                    </p>
-                    <a href="portfolio.html" style="font-weight: 500; display: inline-block; margin-top: var(--spacing-sm); color: var(--primary-teal);">
-                        View Portfolio →
-                    </a>
-                </div>
-
-                <!-- Card 3: Project -->
-                <div class="card">
-                    <a href="project.html">
-                        <img src="home/education.jpg" alt="Education and inequality visualisation" style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--spacing-sm); cursor: pointer;">
-                    </a>
-                    <h3 class="card-title">Education Project</h3>
-                    <p class="card-text">
-                        An interactive exploration of independent schools in England, examining geographic clustering, 
-                        historical costs, academic outcomes, and the relationship between private school density and local state school performance.
-                    </p>
-                    <a href="project.html" style="font-weight: 500; display: inline-block; margin-top: var(--spacing-sm); color: var(--primary-teal);">
-                        Explore Project →
-                    </a>
-                </div>
-
+                <img class="portrait" src="home/sarah.jpg" alt="Portrait of Sarah Rashid" width="450" height="450">
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Key Statistics Section -->
-    <section class="section fade-in-section">
-        <div class="container">
-            <h2 class="text-center mb-lg">Project Highlights</h2>
-            <div class="grid grid-3">
-                <div style="text-align: center;">
-                    <div style="font-size: 3.5rem; font-family: var(--font-serif); font-weight: 600; color: var(--primary-teal); margin-bottom: var(--spacing-xs);">
-                        7
-                    </div>
-                    <p style="font-size: 1.1rem; color: var(--slate);">
-                        Interactive visualisations
-                    </p>
+        <section class="band block">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Selected work</h2>
                 </div>
-                <div style="text-align: center;">
-                    <div style="font-size: 3.5rem; font-family: var(--font-serif); font-weight: 600; color: var(--primary-sage); margin-bottom: var(--spacing-xs);">
-                        1,613
+
+                <article class="feature">
+                    <div class="kind">Interactive project</div>
+                    <div>
+                        <h3><a href="project.html">Does private education create advantage or reflect it?</a></h3>
+                        <p>An interactive investigation of independent schools in England: where they are, what they cost, and how far their local association with state school results survives once area privilege is accounted for. Shortlisted for the Playfair Prize 2026.</p>
                     </div>
-                    <p style="font-size: 1.1rem; color: var(--slate);">
-                        Independent schools mapped across England
-                    </p>
-                </div>
-                <div style="text-align: center;">
-                    <div style="font-size: 3.5rem; font-family: var(--font-serif); font-weight: 600; color: var(--primary-forest); margin-bottom: var(--spacing-xs);">
-                        95 years
+                </article>
+
+                <article class="feature">
+                    <div class="kind">Article</div>
+                    <div>
+                        <h3><a href="https://www.economicsobservatory.com/how-does-health-affect-young-peoples-chances-of-work-and-education">How does health affect young people’s chances of work and education?</a></h3>
+                        <p>Written for the Economics Observatory.</p>
                     </div>
-                    <p style="font-size: 1.1rem; color: var(--slate);">
-                        Of elite school fee data analysed (1930–2025)
-                    </p>
-                </div>
+                </article>
+
+                <article class="feature">
+                    <div class="kind">Charts and analysis</div>
+                    <div>
+                        <h3><a href="work.html">Data visualisation for policy</a></h3>
+                        <p>Charts, maps and short analyses on water access, retail prices, crime, life expectancy and more, with the code behind them.</p>
+                    </div>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-
-    <!-- Footer -->
     <footer>
-        <div class="container">
-            <p style="margin-bottom: var(--spacing-sm); color: var(--cream);">
-                Sarah Rashid | Data Visualisation Portfolio
+        <div class="wrap">
+            <p>Sarah Rashid</p>
+            <p class="small">
+                <a href="https://www.linkedin.com/in/sarah-r-005a70204/">LinkedIn</a> ·
+                <a href="https://github.com/SarahRashid0/SarahRashid0.github.io">GitHub</a> ·
+                <a href="https://www.lse.ac.uk/people/sarah-rashid">LSE staff page</a>
             </p>
-            <p style="font-size: 0.9rem; opacity: 0.8;">
-                <a href="https://www.linkedin.com/in/sarah-r-005a70204/">LinkedIn</a> | 
-                <a href="https://github.com/SarahRashid0/SarahRashid0.github.io.git">GitHub</a>
-            </p>
+            <details class="ai-disclosure">
+                <summary>Disclosure</summary>
+                <p>Generative AI tools were used to help with this website’s code, styling and copy-editing. All content and design decisions are my own.</p>
+            </details>
         </div>
-
-        <details class="ai-disclosure">
-            <summary>Disclosure</summary>
-            <p>Generative AI tools were used responsibly in the creation of this website for CSS styling and troubleshooting. All content and design decisions are my own.</p>
-        </details>
     </footer>
-
-    <script>
-        // Fade-in scroll effect
-        const faders = document.querySelectorAll('.fade-in-section');
-        
-        const appearOptions = {
-            threshold: 0.15,
-            rootMargin: "0px 0px -100px 0px"
-        };
-
-        const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) {
-                    return;
-                } else {
-                    entry.target.classList.add('is-visible');
-                    appearOnScroll.unobserve(entry.target);
-                }
-            });
-        }, appearOptions);
-
-        faders.forEach(fader => {
-            appearOnScroll.observe(fader);
-        });
-    </script>
 </body>
 </html>

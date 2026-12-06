@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work | Sarah Rashid</title>
+    <link rel="icon" href="icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/vega@5.33.1"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.23.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6.28.0"></script>
+</head>
+<body>
+    <nav aria-label="Main">
+        <div class="nav-inner">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="work.html" aria-current="page">Work</a></li>
+                <li><a href="project.html">Education project</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="work-intro">
+            <div class="wrap">
+                <h1>Work</h1>
+                <p class="measure">Writing, charts and analysis. The charts below were made using public data, with the code available in linked notebooks.</p>
+            </div>
+        </section>
+
+        <!-- Writing -->
+        <section class="block">
+            <div class="wrap">
+                <div class="section-head"><h2>Writing</h2></div>
+                <article class="feature">
+                    <div class="kind">Economics Observatory</div>
+                    <div>
+                        <h3><a href="https://www.economicsobservatory.com/how-does-health-affect-young-peoples-chances-of-work-and-education">How does health affect young people’s chances of work and education?</a></h3>
+                        <p>An explainer written for the Economics Observatory.</p>
+                    </div>
+                </article>
+                <article class="feature">
+                    <div class="kind">Interactive project</div>
+                    <div>
+                        <h3><a href="project.html">Does private education create advantage or reflect it?</a></h3>
+                        <p>Shortlisted for the Playfair Prize 2026.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Policy communication -->
+        <section class="band block">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Charts for policy communication</h2>
+                    <p>Two examples of how the choice of chart changes the story the data seems to tell.</p>
+                </div>
+
+                <div class="chart-pair">
+                    <div class="chart-card">
+                        <h4>Global water access: averages and disaggregation</h4>
+                        <p>Headline progress on safely managed drinking water (SDG 6.1) looks modest at the global level.</p>
+                        <figure id="chart-wash-global"></figure>
+                    </div>
+                    <div class="chart-card">
+                        <h4>Rural areas are improving faster</h4>
+                        <p>Splitting the same data by urban and rural areas shows faster improvement in rural areas that the average hides.</p>
+                        <figure id="chart-wash-rural"></figure>
+                    </div>
+                </div>
+
+                <div class="chart-pair" style="margin-top: 3rem;">
+                    <div class="chart-card">
+                        <h4>The original: Reuters’ “Gun deaths in Florida”</h4>
+                        <p>The inverted y-axis made it look as if gun deaths fell after Florida’s “Stand Your Ground” law in 2005.</p>
+                        <figure><img src="portfolio_task4/graph.png" alt="Reuters chart of gun deaths in Florida with an inverted y-axis" width="420"></figure>
+                    </div>
+                    <div class="chart-card">
+                        <h4>The redesign</h4>
+                        <p>I corrected the inverted axis and added tooltips so readers can check individual values.</p>
+                        <figure id="chart-reuters-improved"></figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Maps -->
+        <section class="block">
+            <div class="wrap">
+                <div class="section-head"><h2>Maps</h2></div>
+                <div class="chart-pair">
+                    <div class="chart-card">
+                        <h4>Happiness scores by local authority, Scotland</h4>
+                        <figure id="chart-scotland"></figure>
+                    </div>
+                    <div class="chart-card">
+                        <h4>Main GP sites in Wales</h4>
+                        <figure id="chart-wales"></figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prices -->
+        <section class="band block">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Prices</h2>
+                    <p>Charts built from the Long Run Prices Database, which holds millions of UK retail price observations from 1988. I grouped and averaged the data by product and period or region before plotting.</p>
+                </div>
+                <div class="chart-pair stack">
+                    <div class="chart-card">
+                        <h4>The price of making a cake over the years</h4>
+                        <figure id="chart-cake"></figure>
+                        <p><a href="https://colab.research.google.com/drive/1iJYSNl99KBvNkNCKXxuP3zM6dUqCikA0?usp=sharing" target="_blank" rel="noopener">Notebook</a></p>
+                    </div>
+                    <div class="chart-card">
+                        <h4>Average tampon prices by region</h4>
+                        <figure id="chart-tampon"></figure>
+                        <p><a href="https://colab.research.google.com/drive/1K9BKjem3GkShxAxiYUK0jnUdqk9hbjfO?usp=sharing" target="_blank" rel="noopener">Notebook</a></p>
+                    </div>
+                </div>
+                <div class="chart-card" style="margin-top: 3rem;">
+                    <h4>Paracetamol prices over time</h4>
+                    <p>Interactive: use the controls to filter by product.</p>
+                    <figure id="chart-paracetamol"></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scraping and APIs -->
+        <section class="block">
+            <div class="wrap">
+                <div class="section-head"><h2>Scraping and APIs</h2></div>
+                <div class="chart-pair stack">
+                    <div class="chart-card">
+                        <h4>How headline language on crime differs across UK news outlets</h4>
+                        <p>Word frequencies in crime headlines scraped from BBC News, The Guardian, Sky News and GB News.</p>
+                        <figure id="chart-headlines"></figure>
+                        <p><a href="https://colab.research.google.com/drive/1PxEOg8qmGpshaw8msP094xXporjWxJMO?usp=sharing" target="_blank" rel="noopener">Notebook</a></p>
+                    </div>
+                    <div class="chart-card">
+                        <h4>Street crime in central London</h4>
+                        <p>Data from the <a href="https://data.police.uk/docs/">data.police.uk API</a>, using the <code>crimes-street/all-crime</code> endpoint with latitude and longitude parameters.</p>
+                        <figure id="chart-crime"></figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modelling -->
+        <section class="band block">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Modelling</h2>
+                    <p>Deprivation (Index of Multiple Deprivation) and life expectancy across London boroughs. I expected higher deprivation to be associated with lower life expectancy, and more strongly for males than females.</p>
+                </div>
+                <div class="chart-card">
+                    <figure id="chart-lifeexp"></figure>
+                </div>
+                <div class="measure">
+                    <ul class="stat-list">
+                        <li><span>Males: R² / RMSE</span><span>0.719 / 0.69 years</span></li>
+                        <li><span>Males: coefficient</span><span>−1.108</span></li>
+                        <li><span>Females: R² / RMSE</span><span>0.455 / 0.92 years</span></li>
+                        <li><span>Females: coefficient</span><span>−0.845</span></li>
+                    </ul>
+                    <p>
+                        Deprivation is negatively associated with life expectancy for both sexes, and the single-variable model fits the male data better than the female data. This is an association across boroughs, not evidence of individual-level effects.
+                    </p>
+                    <p><a href="https://colab.research.google.com/drive/1xBiNUosVI1GWlfxvO7NomXqA5PBL7AH_?usp=sharing" target="_blank" rel="noopener">Regression notebook</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other -->
+        <section class="block">
+            <div class="wrap">
+                <div class="section-head"><h2>Other data science work</h2></div>
+                <div class="link-cards">
+                    <div class="link-card">
+                        <a href="https://lse-ds105.github.io/ds105w-2025-group-project-json-derulo/home.html" target="_blank" rel="noopener"><img src="aboutme/crypto.jpg" alt="Cryptocurrency analysis"></a>
+                        <h4><a href="https://lse-ds105.github.io/ds105w-2025-group-project-json-derulo/home.html" target="_blank" rel="noopener">Mimetic behaviour in digital assets</a></h4>
+                        <p>Group project on behavioural patterns and market dynamics in cryptocurrency markets.</p>
+                    </div>
+                    <div class="link-card">
+                        <a href="https://github.com/lse-ds105/mini-project-1-ds105w-2025-SarahRashid0" target="_blank" rel="noopener"><img src="aboutme/weather.jpg" alt="Weather analysis"></a>
+                        <h4><a href="https://github.com/lse-ds105/mini-project-1-ds105w-2025-SarahRashid0" target="_blank" rel="noopener">Extreme weather analysis</a></h4>
+                        <p>Extreme summer conditions across four world capitals.</p>
+                    </div>
+                    <div class="link-card">
+                        <a href="https://github.com/lse-ds105/mini-project-2-ds105w-2025-SarahRashid0" target="_blank" rel="noopener"><img src="aboutme/reddit.jpg" alt="Reddit analysis"></a>
+                        <h4><a href="https://github.com/lse-ds105/mini-project-2-ds105w-2025-SarahRashid0" target="_blank" rel="noopener">Political engagement on Reddit</a></h4>
+                        <p>How online communities discuss political topics.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <p>Sarah Rashid</p>
+            <p class="small">
+                <a href="https://www.linkedin.com/in/sarah-r-005a70204/">LinkedIn</a> ·
+                <a href="https://github.com/SarahRashid0/SarahRashid0.github.io">GitHub</a> ·
+                <a href="https://www.lse.ac.uk/people/sarah-rashid">LSE staff page</a>
+            </p>
+            <details class="ai-disclosure">
+                <summary>Disclosure</summary>
+                <p>Generative AI tools were used to help with this website’s code, styling and copy-editing. All content and design decisions are my own.</p>
+            </details>
+        </div>
+    </footer>
+
+    <script>
+        const charts = {
+            '#chart-wash-global': 'portfolio_task3/washdata.json',
+            '#chart-wash-rural': 'portfolio_task3/washdata_urban_rural.json',
+            '#chart-reuters-improved': 'portfolio_task4/improved_graph.json',
+            '#chart-scotland': 'portfolio_task7/scotland_happiness.json',
+            '#chart-wales': 'portfolio_task7/coordinate_wales_gp.json',
+            '#chart-cake': 'portfolio_task8/cake_avg.json',
+            '#chart-tampon': 'portfolio_task8/tampon_avg_region.json',
+            '#chart-paracetamol': 'portfolio_task9/avg_painkiller_price.json',
+            '#chart-headlines': 'portfolio_task5/scraper_task.json',
+            '#chart-crime': 'portfolio_task5/crime_london.json',
+            '#chart-lifeexp': 'portfolio_task10/life_expectancy_regression.json'
+        };
+        const drawCharts = () => Object.entries(charts).forEach(([sel, url]) => vegaEmbed(sel, url, { actions: true }));
+        // Wait for the web font so chart text renders in Libre Baskerville
+        Promise.all([document.fonts.load('12px "Libre Baskerville"'), document.fonts.load('700 12px "Libre Baskerville"')]).then(drawCharts, drawCharts);
+    </script>
+</body>
+</html>

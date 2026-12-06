@@ -2,45 +2,119 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "data": {
     "values": [
-      {"Year": 1990, "Number of murders": 873},
-      {"Year": 1991, "Number of murders": 810},
-      {"Year": 1992, "Number of murders": 790},
-      {"Year": 1993, "Number of murders": 805},
-      {"Year": 1994, "Number of murders": 730},
-      {"Year": 1995, "Number of murders": 680},
-      {"Year": 1996, "Number of murders": 650},
-      {"Year": 1997, "Number of murders": 630},
-      {"Year": 1998, "Number of murders": 590},
-      {"Year": 1999, "Number of murders": 470},
-      {"Year": 2000, "Number of murders": 490},
-      {"Year": 2001, "Number of murders": 500},
-      {"Year": 2002, "Number of murders": 560},
-      {"Year": 2003, "Number of murders": 580},
-      {"Year": 2004, "Number of murders": 570},
-      {"Year": 2005, "Number of murders": 530},
-      {"Year": 2006, "Number of murders": 730},
-      {"Year": 2007, "Number of murders": 820},
-      {"Year": 2008, "Number of murders": 780},
-      {"Year": 2009, "Number of murders": 680},
-      {"Year": 2010, "Number of murders": 650},
-      {"Year": 2011, "Number of murders": 680},
-      {"Year": 2012, "Number of murders": 721}
+      {
+        "Year": 1990,
+        "Number of murders": 873
+      },
+      {
+        "Year": 1991,
+        "Number of murders": 810
+      },
+      {
+        "Year": 1992,
+        "Number of murders": 790
+      },
+      {
+        "Year": 1993,
+        "Number of murders": 805
+      },
+      {
+        "Year": 1994,
+        "Number of murders": 730
+      },
+      {
+        "Year": 1995,
+        "Number of murders": 680
+      },
+      {
+        "Year": 1996,
+        "Number of murders": 650
+      },
+      {
+        "Year": 1997,
+        "Number of murders": 630
+      },
+      {
+        "Year": 1998,
+        "Number of murders": 590
+      },
+      {
+        "Year": 1999,
+        "Number of murders": 470
+      },
+      {
+        "Year": 2000,
+        "Number of murders": 490
+      },
+      {
+        "Year": 2001,
+        "Number of murders": 500
+      },
+      {
+        "Year": 2002,
+        "Number of murders": 560
+      },
+      {
+        "Year": 2003,
+        "Number of murders": 580
+      },
+      {
+        "Year": 2004,
+        "Number of murders": 570
+      },
+      {
+        "Year": 2005,
+        "Number of murders": 530
+      },
+      {
+        "Year": 2006,
+        "Number of murders": 730
+      },
+      {
+        "Year": 2007,
+        "Number of murders": 820
+      },
+      {
+        "Year": 2008,
+        "Number of murders": 780
+      },
+      {
+        "Year": 2009,
+        "Number of murders": 680
+      },
+      {
+        "Year": 2010,
+        "Number of murders": 650
+      },
+      {
+        "Year": 2011,
+        "Number of murders": 680
+      },
+      {
+        "Year": 2012,
+        "Number of murders": 721
+      }
     ]
   },
   "width": 500,
   "height": 300,
   "title": {
-    "text": "Gun deaths in Florida (Interactive)",
+    "text": "Gun deaths in Florida",
     "subtitle": "Hover to view number of gun deaths by year",
     "anchor": "start",
-    "font": "Baskerville",
-    "subtitleFont": "Baskerville",
+    "font": "Libre Baskerville, Baskerville, serif",
+    "subtitleFont": "Libre Baskerville, Baskerville, serif",
     "fontSize": 18,
     "subtitleFontSize": 12
   },
   "layer": [
     {
-      "mark": {"type": "area", "color": "darkred", "opacity": 0.5, "interpolate": "linear"},
+      "mark": {
+        "type": "area",
+        "color": "darkred",
+        "opacity": 0.5,
+        "interpolate": "linear"
+      },
       "encoding": {
         "x": {
           "field": "Year",
@@ -48,8 +122,8 @@
           "axis": {
             "format": "d",
             "title": null,
-            "labelFont": "Baskerville",
-            "titleFont": "Baskerville"
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif"
           }
         },
         "y": {
@@ -57,44 +131,96 @@
           "type": "quantitative",
           "axis": {
             "title": null,
-            "labelFont": "Baskerville",
-            "titleFont": "Baskerville"
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif"
           }
         }
       }
     },
     {
-      "mark": {"type": "line", "color": "black", "strokeWidth": 2, "interpolate": "linear"},
+      "mark": {
+        "type": "line",
+        "color": "black",
+        "strokeWidth": 2,
+        "interpolate": "linear"
+      },
       "encoding": {
-        "x": {"field": "Year", "type": "quantitative"},
-        "y": {"field": "Number of murders", "type": "quantitative"}
+        "x": {
+          "field": "Year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "Number of murders",
+          "type": "quantitative"
+        }
       }
     },
     {
       "transform": [
-        {"filter": {"param": "hover", "empty": false}}
+        {
+          "filter": {
+            "param": "hover",
+            "empty": false
+          }
+        }
       ],
-      "mark": {"type": "point", "size": 80, "filled": true, "color": "black"},
+      "mark": {
+        "type": "point",
+        "size": 80,
+        "filled": true,
+        "color": "black"
+      },
       "encoding": {
-        "x": {"field": "Year", "type": "quantitative"},
-        "y": {"field": "Number of murders", "type": "quantitative"},
+        "x": {
+          "field": "Year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "Number of murders",
+          "type": "quantitative"
+        },
         "tooltip": [
-          {"field": "Year", "type": "quantitative", "title": "Year"},
-          {"field": "Number of murders", "type": "quantitative", "title": "Number of Murders", "format": ","}
+          {
+            "field": "Year",
+            "type": "quantitative",
+            "title": "Year"
+          },
+          {
+            "field": "Number of murders",
+            "type": "quantitative",
+            "title": "Number of Murders",
+            "format": ","
+          }
         ]
       }
     },
     {
       "mark": "rule",
       "encoding": {
-        "x": {"field": "Year", "type": "quantitative"},
+        "x": {
+          "field": "Year",
+          "type": "quantitative"
+        },
         "opacity": {
-          "condition": {"value": 0.3, "param": "hover", "empty": false},
+          "condition": {
+            "value": 0.3,
+            "param": "hover",
+            "empty": false
+          },
           "value": 0
         },
         "tooltip": [
-          {"field": "Year", "type": "quantitative", "title": "Year"},
-          {"field": "Number of murders", "type": "quantitative", "title": "Number of Murders", "format": ","}
+          {
+            "field": "Year",
+            "type": "quantitative",
+            "title": "Year"
+          },
+          {
+            "field": "Number of murders",
+            "type": "quantitative",
+            "title": "Number of Murders",
+            "format": ","
+          }
         ]
       },
       "params": [
@@ -102,7 +228,9 @@
           "name": "hover",
           "select": {
             "type": "point",
-            "fields": ["Year"],
+            "fields": [
+              "Year"
+            ],
             "nearest": true,
             "on": "pointerover",
             "clear": "pointerout"
@@ -112,10 +240,14 @@
     }
   ],
   "config": {
-    "background": "#FDFBF7",
+    "background": "#F5F1E8",
     "style": {
-      "guide-label": {"font": "Baskerville"},
-      "guide-title": {"font": "Baskerville"}
+      "guide-label": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      },
+      "guide-title": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      }
     }
   }
 }

@@ -5,9 +5,9 @@
     "subtitle": "London boroughs: Does private school presence correlate with state GCSE results?",
     "fontSize": 18,
     "anchor": "start",
-    "font": "Baskerville, sans-serif",
+    "font": "Libre Baskerville, Baskerville, serif",
     "color": "#2d3e2d",
-    "subtitleFont": "Baskerville, sans-serif",
+    "subtitleFont": "Libre Baskerville, Baskerville, serif",
     "subtitleColor": "#5a6b5a",
     "subtitleFontSize": 14
   },
@@ -29,10 +29,12 @@
           "field": "independent_school_count",
           "type": "quantitative",
           "title": "Number of Independent Schools",
-          "scale": {"zero": true},
+          "scale": {
+            "zero": true
+          },
           "axis": {
-            "labelFont": "Baskerville, sans-serif",
-            "titleFont": "Baskerville, sans-serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif",
             "labelColor": "#2d3e2d",
             "titleColor": "#2d3e2d"
           }
@@ -41,10 +43,16 @@
           "field": "gcse_grade5_pct",
           "type": "quantitative",
           "title": "State School GCSE Performance (% Grade 5+)",
-          "scale": {"zero": false, "domain": [40, 75]},
+          "scale": {
+            "zero": false,
+            "domain": [
+              40,
+              75
+            ]
+          },
           "axis": {
-            "labelFont": "Baskerville, sans-serif",
-            "titleFont": "Baskerville, sans-serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif",
             "labelColor": "#2d3e2d",
             "titleColor": "#2d3e2d"
           }
@@ -53,9 +61,22 @@
           "value": "#4a7c7c"
         },
         "tooltip": [
-          {"field": "Name", "type": "nominal", "title": "Borough"},
-          {"field": "independent_school_count", "type": "quantitative", "title": "Independent Schools"},
-          {"field": "gcse_grade5_pct", "type": "quantitative", "title": "GCSE Grade 5+ (%)", "format": ".1f"}
+          {
+            "field": "Name",
+            "type": "nominal",
+            "title": "Borough"
+          },
+          {
+            "field": "independent_school_count",
+            "type": "quantitative",
+            "title": "Independent Schools"
+          },
+          {
+            "field": "gcse_grade5_pct",
+            "type": "quantitative",
+            "title": "GCSE Grade 5+ (%)",
+            "format": ".1f"
+          }
         ]
       }
     },
@@ -69,46 +90,70 @@
         {
           "regression": "gcse_grade5_pct",
           "on": "independent_school_count",
-          "extent": [0, 35]
+          "extent": [
+            0,
+            35
+          ]
         }
       ],
       "encoding": {
         "x": {
           "field": "independent_school_count",
           "type": "quantitative",
-          "scale": {"zero": true}
+          "scale": {
+            "zero": true
+          }
         },
         "y": {
           "field": "gcse_grade5_pct",
           "type": "quantitative",
-          "scale": {"zero": false, "domain": [40, 75]}
+          "scale": {
+            "zero": false,
+            "domain": [
+              40,
+              75
+            ]
+          }
         }
       }
     },
     {
-        "mark": {
-            "type": "text",
-            "align": "left",
-            "baseline": "top",
-            "dx": 5,
-            "fontSize": 13,
-            "font": "Baskerville, sans-serif",
-            "color": "#5a6b5a"
-        },
-        "data": {
-            "values": [
-                {"labelXYZ": ["r=0.380", "R² =0.145"]}
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "top",
+        "dx": 5,
+        "fontSize": 13,
+        "font": "Libre Baskerville, Baskerville, serif",
+        "color": "#5a6b5a"
+      },
+      "data": {
+        "values": [
+          {
+            "labelXYZ": [
+              "r=0.380",
+              "R² =0.145"
             ]
+          }
+        ]
+      },
+      "encoding": {
+        "x": {
+          "value": 10
         },
-        "encoding": {
-            "x": {"value": 10},
-            "y": {"value": 10},
-            "text": {"field": "labelXYZ"}
+        "y": {
+          "value": 10
+        },
+        "text": {
+          "field": "labelXYZ"
         }
+      }
     }
   ],
   "config": {
     "background": "#FDFBF7",
-    "view": {"stroke": null}
+    "view": {
+      "stroke": null
+    }
   }
 }

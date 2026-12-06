@@ -4,9 +4,9 @@
     "text": "Percentage of students progressing to top universities by school type (2008-2024)",
     "fontSize": 18,
     "anchor": "start",
-    "font": "Baskerville, sans-serif",
+    "font": "Libre Baskerville, Baskerville, serif",
     "color": "#2d3e2d",
-    "subtitleFont": "Baskerville, sans-serif",
+    "subtitleFont": "Libre Baskerville, Baskerville, serif",
     "subtitleColor": "#5a6b5a",
     "subtitleFontSize": 14
   },
@@ -41,8 +41,15 @@
   ],
   "transform": [
     {
-      "fold": ["Independent", "Other_State", "Selective_State"],
-      "as": ["school_type", "progression_rate"]
+      "fold": [
+        "Independent",
+        "Other_State",
+        "Selective_State"
+      ],
+      "as": [
+        "school_type",
+        "progression_rate"
+      ]
     },
     {
       "calculate": "split(datum.year, '/')[0]",
@@ -69,8 +76,8 @@
           "title": "Academic Year",
           "axis": {
             "labelAngle": -45,
-            "labelFont": "Baskerville, sans-serif",
-            "titleFont": "Baskerville, sans-serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif",
             "labelColor": "#2d3e2d",
             "titleColor": "#2d3e2d"
           }
@@ -80,11 +87,14 @@
           "type": "quantitative",
           "title": "High Tariff University Progression (%)",
           "scale": {
-            "domain": [0, 70]
+            "domain": [
+              0,
+              70
+            ]
           },
           "axis": {
-            "labelFont": "Baskerville, sans-serif",
-            "titleFont": "Baskerville, sans-serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif",
             "labelColor": "#2d3e2d",
             "titleColor": "#2d3e2d"
           }
@@ -94,12 +104,20 @@
           "type": "nominal",
           "title": "School Type",
           "scale": {
-            "domain": ["Independent", "Selective_State", "Other_State"],
-            "range": ["#6b8e6b", "#8b9d77", "#4a7c7c"]
+            "domain": [
+              "Independent",
+              "Selective_State",
+              "Other_State"
+            ],
+            "range": [
+              "#6b8e6b",
+              "#8b9d77",
+              "#4a7c7c"
+            ]
           },
           "legend": {
-            "labelFont": "Baskerville, sans-serif",
-            "titleFont": "Baskerville, sans-serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif",
+            "titleFont": "Libre Baskerville, Baskerville, serif",
             "labelColor": "#2d3e2d",
             "titleColor": "#2d3e2d",
             "labelExpr": "datum.label == 'Independent' ? 'Independent Schools' : datum.label == 'Selective_State' ? 'Selective State (Grammar)' : 'Other State Schools'"
@@ -126,21 +144,45 @@
           "field": "school_type",
           "type": "nominal",
           "scale": {
-            "domain": ["Independent", "Selective_State", "Other_State"],
-            "range": ["#6b8e6b", "#8b9d77", "#4a7c7c"]
+            "domain": [
+              "Independent",
+              "Selective_State",
+              "Other_State"
+            ],
+            "range": [
+              "#6b8e6b",
+              "#8b9d77",
+              "#4a7c7c"
+            ]
           },
           "legend": null
         },
         "tooltip": [
-          {"field": "year", "type": "ordinal", "title": "Year"},
-          {"field": "school_type", "type": "nominal", "title": "School Type"},
-          {"field": "progression_rate", "type": "quantitative", "title": "High Tariff Progression (%)", "format": ".1f"}
+          {
+            "field": "year",
+            "type": "ordinal",
+            "title": "Year"
+          },
+          {
+            "field": "school_type",
+            "type": "nominal",
+            "title": "School Type"
+          },
+          {
+            "field": "progression_rate",
+            "type": "quantitative",
+            "title": "High Tariff Progression (%)",
+            "format": ".1f"
+          }
         ]
       }
     }
   ],
   "config": {
-    "background":"#F5F1E8",
-    "view": { "stroke": null, "fill": "#F5F1E8"}
+    "background": "#F5F1E8",
+    "view": {
+      "stroke": null,
+      "fill": "#F5F1E8"
+    }
   }
 }

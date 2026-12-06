@@ -3,51 +3,77 @@
   "description": "Map showing Welsh Local Authority District boundaries using 2025 administrative boundaries.",
   "title": {
     "text": "GP Practices in Wales",
-    "font": "Baskerville"
+    "font": "Libre Baskerville, Baskerville, serif"
   },
   "width": 400,
   "height": 400,
-
   "layer": [
     {
       "data": {
         "url": "https://raw.githubusercontent.com/jhellingsdata/RADataHub/refs/heads/main/MappingWorkshop/geo_data/LAD_WLS_2025_05.topojson",
-
-        "format": {"type": "topojson", "feature": "object_name"}
+        "format": {
+          "type": "topojson",
+          "feature": "object_name"
+        }
       },
-      "projection": {"type": "mercator"},
+      "projection": {
+        "type": "mercator"
+      },
       "mark": {
         "type": "geoshape",
         "fill": "#bae6c5",
         "stroke": "white",
         "strokeWidth": 1
       },
-
       "encoding": {
-        "tooltip": {"field": "properties.LAD25NM"}
+        "tooltip": {
+          "field": "properties.LAD25NM"
+        }
       }
     },
     {
       "data": {
         "url": "https://raw.githubusercontent.com/SarahRashid0/SarahRashid0.github.io/refs/heads/main/portfolio_task7/gpmainsites_ogl.csv"
       },
-      "projection": {"type": "mercator"},
+      "projection": {
+        "type": "mercator"
+      },
       "mark": "circle",
       "encoding": {
-        "longitude": {"field": "longitude", "type": "quantitative"},
-        "latitude": {"field": "latitude", "type": "quantitative"},
-        "color": {"value": "navy"},
+        "longitude": {
+          "field": "longitude",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "latitude",
+          "type": "quantitative"
+        },
+        "color": {
+          "value": "navy"
+        },
         "tooltip": [
-          {"field": "Practice Name"}
+          {
+            "field": "Practice Name"
+          }
         ]
-      }
+      },
+      "transform": [
+        {
+          "calculate": "replace(datum['Practice Name'], /'/g, '’')",
+          "as": "Practice Name"
+        }
+      ]
     }
   ],
   "config": {
     "background": "#FDFBF7",
     "style": {
-      "guide-label": {"font": "Baskerville"},
-      "guide-title": {"font": "Baskerville"}
+      "guide-label": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      },
+      "guide-title": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      }
     }
   }
 }

@@ -1,14 +1,13 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Knife crime incidents in London using UK Police API",
-
+  "description": "Street crimes by category near central London, from the UK Police API.",
   "data": {
     "url": "https://data.police.uk/api/crimes-street/all-crime?lat=51.5074&lng=-0.1278",
-    "format": {"type": "json"}
+    "format": {
+      "type": "json"
+    }
   },
-
   "mark": "bar",
-
   "encoding": {
     "y": {
       "field": "category",
@@ -16,8 +15,8 @@
       "title": "Crime Category",
       "sort": "-x",
       "axis": {
-        "labelFont": "Baskerville",
-        "titleFont": "Baskerville"
+        "labelFont": "Libre Baskerville, Baskerville, serif",
+        "titleFont": "Libre Baskerville, Baskerville, serif"
       }
     },
     "x": {
@@ -25,8 +24,8 @@
       "type": "quantitative",
       "title": "Number of Crimes",
       "axis": {
-        "labelFont": "Baskerville",
-        "titleFont": "Baskerville"
+        "labelFont": "Libre Baskerville, Baskerville, serif",
+        "titleFont": "Libre Baskerville, Baskerville, serif"
       }
     },
     "color": {
@@ -35,15 +34,30 @@
       "legend": null
     },
     "tooltip": [
-      {"field": "category", "title": "Category"},
-      {"aggregate": "count", "title": "Number of Crimes"}
+      {
+        "field": "category",
+        "title": "Category"
+      },
+      {
+        "aggregate": "count",
+        "title": "Number of Crimes"
+      }
     ]
   },
   "config": {
     "background": "#FDFBF7",
     "style": {
-      "guide-label": {"font": "Baskerville"},
-      "guide-title": {"font": "Baskerville"}
+      "guide-label": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      },
+      "guide-title": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      }
     }
+  },
+  "title": {
+    "text": "Street crime near central London, by category",
+    "font": "Libre Baskerville, Baskerville, serif",
+    "anchor": "start"
   }
 }

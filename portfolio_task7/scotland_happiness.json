@@ -1,47 +1,49 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Map showing Welsh Local Authority District boundaries using 2025 administrative boundaries.",
+  "description": "Map showing Scottish local authorities shaded by happiness score (2023).",
   "title": {
     "text": "Scottish Local Authorities and Happiness Scores (2023)",
-    "font": "Baskerville"
+    "font": "Libre Baskerville, Baskerville, serif"
   },
   "width": 400,
   "height": 400,
   "data": {
     "url": "https://raw.githubusercontent.com/jhellingsdata/RADataHub/refs/heads/main/MappingWorkshop/geo_data/LAD_SCT_2025_05.topojson",
-
-    "format": {"type": "topojson", "feature": "object_name"}
+    "format": {
+      "type": "topojson",
+      "feature": "object_name"
+    }
   },
-
   "transform": [
     {
       "lookup": "properties.LAD25CD",
       "from": {
         "data": {
           "url": "https://raw.githubusercontent.com/SarahRashid0/SarahRashid0.github.io/refs/heads/main/portfolio_task7/scotland_happiness.csv"
-          },
-      "key": "Area Codes",
-      "fields": ["2023"]
+        },
+        "key": "Area Codes",
+        "fields": [
+          "2023"
+        ]
       }
     }
   ],
-
   "mark": {
     "type": "geoshape",
     "stroke": "white",
     "strokeWidth": 0.5
   },
-
-  "projection": {"type": "mercator"},
-
+  "projection": {
+    "type": "mercator"
+  },
   "encoding": {
     "color": {
       "field": "2023",
       "type": "quantitative",
       "title": "Happiness Scores",
       "legend": {
-        "labelFont": "Baskerville",
-        "titleFont": "Baskerville"
+        "labelFont": "Libre Baskerville, Baskerville, serif",
+        "titleFont": "Libre Baskerville, Baskerville, serif"
       }
     },
     "tooltip": [
@@ -54,12 +56,16 @@
         "title": "Happiness Scores"
       }
     ]
-    },
+  },
   "config": {
     "background": "#FDFBF7",
     "style": {
-      "guide-label": {"font": "Baskerville"},
-      "guide-title": {"font": "Baskerville"}
+      "guide-label": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      },
+      "guide-title": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      }
     }
   }
 }

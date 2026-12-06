@@ -2,7 +2,7 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
     "text": "Life expectancy vs Deprivation in London Boroughs",
-    "font": "Baskerville"
+    "font": "Libre Baskerville, Baskerville, serif"
   },
   "width": 650,
   "height": 450,
@@ -27,11 +27,14 @@
           "type": "quantitative",
           "title": "Index of Multiple Deprivation (IMD)",
           "scale": {
-            "domain": [8, 34]
+            "domain": [
+              8,
+              34
+            ]
           },
           "axis": {
-            "titleFont": "Baskerville",
-            "labelFont": "Baskerville"
+            "titleFont": "Libre Baskerville, Baskerville, serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif"
           }
         },
         "y": {
@@ -39,35 +42,61 @@
           "type": "quantitative",
           "title": "Life Expectancy (years)",
           "scale": {
-            "domain": [76, 87]
+            "domain": [
+              76,
+              87
+            ]
           },
           "axis": {
-            "titleFont": "Baskerville",
-            "labelFont": "Baskerville"
+            "titleFont": "Libre Baskerville, Baskerville, serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif"
           }
         },
         "color": {
           "field": "Sex",
           "type": "nominal",
           "scale": {
-            "domain": ["Male", "Female"],
-            "range": ["#4A90E2", "#E24A90"]
+            "domain": [
+              "Male",
+              "Female"
+            ],
+            "range": [
+              "#4A90E2",
+              "#E24A90"
+            ]
           },
           "legend": {
             "title": "Sex",
             "orient": "top-right",
-            "titleFont": "Baskerville",
-            "labelFont": "Baskerville"
+            "titleFont": "Libre Baskerville, Baskerville, serif",
+            "labelFont": "Libre Baskerville, Baskerville, serif"
           }
         },
         "opacity": {
           "value": 0.5
         },
         "tooltip": [
-          {"field": "Borough", "type": "nominal", "title": "Borough"},
-          {"field": "LifeExpectancy", "type": "quantitative", "title": "Life Expectancy", "format": ".2f"},
-          {"field": "IMD", "type": "quantitative", "title": "IMD Score"},
-          {"field": "Sex", "type": "nominal", "title": "Sex"}
+          {
+            "field": "Borough",
+            "type": "nominal",
+            "title": "Borough"
+          },
+          {
+            "field": "LifeExpectancy",
+            "type": "quantitative",
+            "title": "Life Expectancy",
+            "format": ".2f"
+          },
+          {
+            "field": "IMD",
+            "type": "quantitative",
+            "title": "IMD Score"
+          },
+          {
+            "field": "Sex",
+            "type": "nominal",
+            "title": "Sex"
+          }
         ]
       }
     },
@@ -90,15 +119,24 @@
           "field": "LifeExpectancy",
           "type": "quantitative",
           "scale": {
-            "domain": [76, 87]
+            "domain": [
+              76,
+              87
+            ]
           }
         },
         "color": {
           "field": "Sex",
           "type": "nominal",
           "scale": {
-            "domain": ["Male", "Female"],
-            "range": ["#4A90E2", "#E24A90"]
+            "domain": [
+              "Male",
+              "Female"
+            ],
+            "range": [
+              "#4A90E2",
+              "#E24A90"
+            ]
           },
           "legend": null
         }
@@ -106,10 +144,14 @@
     }
   ],
   "config": {
-    "background": "#FDFBF7",
+    "background": "#F5F1E8",
     "style": {
-      "guide-label": {"font": "Baskerville"},
-      "guide-title": {"font": "Baskerville"}
+      "guide-label": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      },
+      "guide-title": {
+        "font": "Libre Baskerville, Baskerville, serif"
+      }
     }
   }
 }
