@@ -245,6 +245,9 @@ nav {
     margin-bottom: 1.25rem;
 }
 
+a.prize { text-decoration: none; }
+a.prize:hover { background: var(--sage); color: #fff; border-color: var(--sage); }
+
 .why-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 14rem;
