@@ -1,18 +1,15 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "UK Paracetamol Prices: London, NI, Scotland, Wales",
-    "anchor": "start",
-    "fontSize": 18,
-    "fontWeight": "bold",
-    "font": "Libre Baskerville, Baskerville, serif",
-    "subtitle": [
+    "text": [
       "Average prices over time",
       "Source: ONS microdata via Davies"
     ],
-    "subtitleFontSize": 13,
-    "subtitleColor": "#666",
-    "subtitleFont": "Libre Baskerville, Baskerville, serif"
+    "font": "Libre Baskerville, Baskerville, serif",
+    "fontSize": 12,
+    "fontWeight": "normal",
+    "color": "#676A86",
+    "anchor": "start"
   },
   "width": 500,
   "height": 300,

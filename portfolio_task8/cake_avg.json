@@ -71,14 +71,14 @@
     }
   },
   "title": {
-    "text": "The Price of Making a Cake",
-    "font": "Libre Baskerville, Baskerville, serif",
-    "subtitleFont": "Libre Baskerville, Baskerville, serif",
-    "subtitle": [
+    "text": [
       "Average price of cake components",
-      "Source: ONS microdata via Davies (2021)",
-      ""
+      "Source: ONS microdata via Davies (2021)"
     ],
+    "font": "Libre Baskerville, Baskerville, serif",
+    "fontSize": 12,
+    "fontWeight": "normal",
+    "color": "#676A86",
     "anchor": "start"
   },
   "height": 400,
